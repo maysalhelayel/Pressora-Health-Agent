@@ -1,0 +1,4254 @@
+[
+  {
+    "scenario": "Relevant question",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "within"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "experience"
+    ],
+    "actual_questions": [
+      "experience"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "experience",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "expressions": [
+      "ASKING",
+      "THINKING",
+      "INFORMATIVE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {},
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "missing supporting finding",
+          "movement": "different branch",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "already addressed",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": null,
+        "rationale": "No relevant question.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [
+      {
+        "source": "self_report",
+        "key": "experience",
+        "value": "yes",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      }
+    ],
+    "probe": "",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "no eligible question",
+    "passed": true
+  },
+  {
+    "scenario": "No eligible question",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [],
+    "actual_questions": [],
+    "answers": [],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "COMPLETED"
+    ],
+    "expressions": [],
+    "selections": [
+      {
+        "eligible": {},
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": null,
+        "rationale": "No relevant question.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [],
+    "probe": "",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "no eligible question",
+    "passed": true
+  },
+  {
+    "scenario": "Rest confirmed",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_STATISTICAL_FLAG",
+      "findings": [
+        "flag"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "rest"
+    ],
+    "actual_questions": [
+      "rest"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "rest",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "expressions": [
+      "ASKING",
+      "THINKING",
+      "INFORMATIVE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "rest": 85
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "rest",
+        "rationale": "Record the circumstances of a target difference or statistical flag.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "rest": 85
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "rest",
+        "rationale": "Record the circumstances of a target difference or statistical flag.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {},
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "already addressed",
+          "movement": "different branch",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": null,
+        "rationale": "No relevant question.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [
+      {
+        "source": "self_report",
+        "key": "rest",
+        "value": "yes",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      }
+    ],
+    "probe": "",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "no eligible question",
+    "passed": true
+  },
+  {
+    "scenario": "Different branch after no",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_STATISTICAL_FLAG",
+      "findings": [
+        "flag"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "rest",
+      "movement"
+    ],
+    "actual_questions": [
+      "rest",
+      "movement"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "rest",
+        "version": "8.0",
+        "option": "no",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "movement",
+        "version": "8.0",
+        "option": "no",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "expressions": [
+      "ASKING",
+      "THINKING",
+      "ASKING",
+      "THINKING",
+      "INFORMATIVE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "rest": 85
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "rest",
+        "rationale": "Record the circumstances of a target difference or statistical flag.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "rest": 85
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "rest",
+        "rationale": "Record the circumstances of a target difference or statistical flag.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "movement": 90
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "already addressed",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": "movement",
+        "rationale": "Clarify the reported circumstances.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {},
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "already addressed",
+          "movement": "already addressed",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": null,
+        "rationale": "No relevant question.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [
+      {
+        "source": "self_report",
+        "key": "rest",
+        "value": "no",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      },
+      {
+        "source": "self_report",
+        "key": "movement",
+        "value": "no",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      }
+    ],
+    "probe": "",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "no eligible question",
+    "passed": true
+  },
+  {
+    "scenario": "Documented medication",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "medications",
+        "repeated"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "med_permission",
+      "med_today",
+      "med_time"
+    ],
+    "actual_questions": [
+      "med_permission",
+      "med_today",
+      "med_time"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "med_permission",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "med_today",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "med_time",
+        "version": "8.0",
+        "option": "no",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "expressions": [
+      "ENCOURAGING",
+      "THINKING",
+      "ASKING",
+      "THINKING",
+      "ASKING",
+      "THINKING",
+      "INFORMATIVE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "med_permission": 80,
+          "pattern": 70
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_today": "follow-up only",
+          "med_time": "follow-up only",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "med_permission",
+        "rationale": "Medication is documented and the history includes repeated differences.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "med_permission": 80,
+          "pattern": 70
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_today": "follow-up only",
+          "med_time": "follow-up only",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "med_permission",
+        "rationale": "Medication is documented and the history includes repeated differences.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "med_today": 80
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "missing supporting finding",
+          "movement": "different branch",
+          "med_permission": "already addressed",
+          "med_time": "different branch",
+          "pattern": "different branch",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": "med_today",
+        "rationale": "You agreed to describe today's routine.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "med_time": 80
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "missing supporting finding",
+          "movement": "different branch",
+          "med_permission": "already addressed",
+          "med_today": "already addressed",
+          "pattern": "different branch",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": "med_time",
+        "rationale": "You reported taking it today.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {},
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "missing supporting finding",
+          "movement": "different branch",
+          "med_permission": "already addressed",
+          "med_today": "already addressed",
+          "med_time": "already addressed",
+          "pattern": "different branch",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": null,
+        "rationale": "No relevant question.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [
+      {
+        "source": "self_report",
+        "key": "med_today",
+        "value": "yes",
+        "validity": "day",
+        "at": "2025-06-15T12:00:00+00:00"
+      },
+      {
+        "source": "self_report",
+        "key": "med_time",
+        "value": "no",
+        "validity": "day",
+        "at": "2025-06-15T12:00:00+00:00"
+      }
+    ],
+    "probe": "",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "no eligible question",
+    "passed": true
+  },
+  {
+    "scenario": "No documented medication",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "repeated"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "pattern"
+    ],
+    "actual_questions": [
+      "pattern"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "pattern",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "expressions": [
+      "ASKING",
+      "THINKING",
+      "INFORMATIVE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "pattern": 70
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "context requirement not met",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "pattern",
+        "rationale": "The history includes a repeated difference or a time pattern.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "pattern": 70
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "context requirement not met",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "pattern",
+        "rationale": "The history includes a repeated difference or a time pattern.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {},
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "missing supporting finding",
+          "movement": "different branch",
+          "med_permission": "context requirement not met",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "already addressed",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": null,
+        "rationale": "No relevant question.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [
+      {
+        "source": "self_report",
+        "key": "pattern",
+        "value": "yes",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      }
+    ],
+    "probe": "",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "no eligible question",
+    "passed": true
+  },
+  {
+    "scenario": "Missing targets",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "target_gap"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "experience",
+      "difficulty"
+    ],
+    "actual_questions": [
+      "experience",
+      "difficulty"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "experience",
+        "version": "8.0",
+        "option": "no",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "difficulty",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "expressions": [
+      "ASKING",
+      "THINKING",
+      "ASKING",
+      "THINKING",
+      "INFORMATIVE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "difficulty": 70
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "missing supporting finding",
+          "movement": "different branch",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "already addressed",
+          "steady": "different branch"
+        },
+        "selected": "difficulty",
+        "rationale": "You mentioned difficulty taking this reading.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {},
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "missing supporting finding",
+          "movement": "different branch",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "already addressed",
+          "steady": "different branch",
+          "difficulty": "already addressed"
+        },
+        "selected": null,
+        "rationale": "No relevant question.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [
+      {
+        "source": "self_report",
+        "key": "experience",
+        "value": "no",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      },
+      {
+        "source": "self_report",
+        "key": "difficulty",
+        "value": "yes",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      }
+    ],
+    "probe": "",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "no eligible question",
+    "passed": true
+  },
+  {
+    "scenario": "Insufficient history",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "limited"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [],
+    "actual_questions": [],
+    "answers": [],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "COMPLETED"
+    ],
+    "expressions": [],
+    "selections": [
+      {
+        "eligible": {},
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": null,
+        "rationale": "No relevant question.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [],
+    "probe": "",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "no eligible question",
+    "passed": true
+  },
+  {
+    "scenario": "Statistical flag",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_STATISTICAL_FLAG",
+      "findings": [
+        "flag"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "rest",
+      "movement",
+      "steady"
+    ],
+    "actual_questions": [
+      "rest",
+      "movement",
+      "steady"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "rest",
+        "version": "8.0",
+        "option": "no",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "movement",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "steady",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "COMPLETED"
+    ],
+    "expressions": [
+      "ASKING",
+      "THINKING",
+      "ASKING",
+      "THINKING",
+      "ASKING",
+      "THINKING",
+      "INFORMATIVE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "rest": 85
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "rest",
+        "rationale": "Record the circumstances of a target difference or statistical flag.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "rest": 85
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "rest",
+        "rationale": "Record the circumstances of a target difference or statistical flag.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "movement": 90
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "already addressed",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": "movement",
+        "rationale": "Clarify the reported circumstances.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "steady": 70
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "already addressed",
+          "movement": "already addressed",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "difficulty": "different branch"
+        },
+        "selected": "steady",
+        "rationale": "Clarify the reported movement during this reading.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [
+      {
+        "source": "self_report",
+        "key": "rest",
+        "value": "no",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      },
+      {
+        "source": "self_report",
+        "key": "movement",
+        "value": "yes",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      },
+      {
+        "source": "self_report",
+        "key": "steady",
+        "value": "yes",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      }
+    ],
+    "probe": "",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "question limit",
+    "passed": true
+  },
+  {
+    "scenario": "Multiple findings",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_STATISTICAL_FLAG",
+      "findings": [
+        "within",
+        "flag",
+        "rise"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "rest"
+    ],
+    "actual_questions": [
+      "rest"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "rest",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "expressions": [
+      "ASKING",
+      "THINKING",
+      "INFORMATIVE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "rest": 85,
+          "pattern": 70
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "routine": "context requirement not met",
+          "experience": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "rest",
+        "rationale": "Record the circumstances of a target difference or statistical flag.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "rest": 85,
+          "pattern": 70
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "routine": "context requirement not met",
+          "experience": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "rest",
+        "rationale": "Record the circumstances of a target difference or statistical flag.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {},
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "already addressed",
+          "movement": "different branch",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "different branch",
+          "routine": "context requirement not met",
+          "experience": "context requirement not met",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": null,
+        "rationale": "No relevant question.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [
+      {
+        "source": "self_report",
+        "key": "rest",
+        "value": "yes",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      }
+    ],
+    "probe": "",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "no eligible question",
+    "passed": true
+  },
+  {
+    "scenario": "Check the device",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "VERIFY_MEASUREMENT",
+      "findings": [
+        "verification"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "verify",
+      "device"
+    ],
+    "actual_questions": [
+      "verify",
+      "device"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "verify",
+        "version": "8.0",
+        "option": "check",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "device",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "expressions": [
+      "CONCERNED",
+      "THINKING",
+      "ASKING",
+      "THINKING",
+      "INFORMATIVE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "verify": 100
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "verify",
+        "rationale": "The saved decision requests verification.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "verify": 100
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "verify",
+        "rationale": "The saved decision requests verification.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "device": 100
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "already addressed",
+          "rest": "missing supporting finding",
+          "movement": "different branch",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": "device",
+        "rationale": "You chose to check the saved numbers.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {},
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "already addressed",
+          "device": "already addressed",
+          "rest": "missing supporting finding",
+          "movement": "different branch",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": null,
+        "rationale": "No relevant question.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [
+      {
+        "source": "self_report",
+        "key": "verify",
+        "value": "check",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      },
+      {
+        "source": "self_report",
+        "key": "device",
+        "value": "yes",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      }
+    ],
+    "probe": "",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "no eligible question",
+    "passed": true
+  },
+  {
+    "scenario": "Keep the reading",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "VERIFY_MEASUREMENT",
+      "findings": [
+        "verification"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "verify"
+    ],
+    "actual_questions": [
+      "verify"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "verify",
+        "version": "8.0",
+        "option": "keep",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "expressions": [
+      "CONCERNED",
+      "THINKING",
+      "INFORMATIVE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "verify": 100
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "verify",
+        "rationale": "The saved decision requests verification.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "verify": 100
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "verify",
+        "rationale": "The saved decision requests verification.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {},
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "already addressed",
+          "device": "different branch",
+          "rest": "missing supporting finding",
+          "movement": "different branch",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": null,
+        "rationale": "No relevant question.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [
+      {
+        "source": "self_report",
+        "key": "verify",
+        "value": "keep",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      }
+    ],
+    "probe": "",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "no eligible question",
+    "passed": true
+  },
+  {
+    "scenario": "Decline invitation",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "within"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [],
+    "actual_questions": [],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "later",
+        "kind": "declined",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SKIPPED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SKIPPED"
+    ],
+    "expressions": [],
+    "selections": [
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [],
+    "probe": "",
+    "final_status": "SKIPPED",
+    "expected_status": "SKIPPED",
+    "reason": "later",
+    "passed": true
+  },
+  {
+    "scenario": "Skip question",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "within"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "experience"
+    ],
+    "actual_questions": [
+      "experience"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "experience",
+        "version": "8.0",
+        "option": "skip",
+        "kind": "skipped",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SKIPPED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SKIPPED"
+    ],
+    "expressions": [
+      "ASKING",
+      "THINKING",
+      "IDLE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [],
+    "probe": "",
+    "final_status": "SKIPPED",
+    "expected_status": "SKIPPED",
+    "reason": "skip",
+    "passed": true
+  },
+  {
+    "scenario": "Unknown answer",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "within"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "experience"
+    ],
+    "actual_questions": [
+      "experience"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "experience",
+        "version": "8.0",
+        "option": "unknown",
+        "kind": "unknown",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "expressions": [
+      "ASKING",
+      "THINKING",
+      "INFORMATIVE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {},
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "missing supporting finding",
+          "movement": "different branch",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "already addressed",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": null,
+        "rationale": "No relevant question.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [],
+    "probe": "",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "no eligible question",
+    "passed": true
+  },
+  {
+    "scenario": "Invalid answer identifier",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "within"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "experience"
+    ],
+    "actual_questions": [
+      "experience"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER"
+    ],
+    "expressions": [
+      "ASKING"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [],
+    "probe": "invalid",
+    "final_status": "WAITING_FOR_ANSWER",
+    "expected_status": "WAITING_FOR_ANSWER",
+    "reason": "",
+    "passed": true
+  },
+  {
+    "scenario": "Duplicate submission",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "within"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "experience"
+    ],
+    "actual_questions": [
+      "experience"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER"
+    ],
+    "expressions": [
+      "ASKING"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [],
+    "probe": "duplicate",
+    "final_status": "WAITING_FOR_ANSWER",
+    "expected_status": "WAITING_FOR_ANSWER",
+    "reason": "",
+    "passed": true
+  },
+  {
+    "scenario": "Repetition prevention",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "medications",
+        "repeated"
+      ],
+      "evidence": {},
+      "previous": [
+        "med_permission",
+        "med_today"
+      ],
+      "declined": false
+    },
+    "expected_questions": [
+      "pattern"
+    ],
+    "actual_questions": [
+      "pattern"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "pattern",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "expressions": [
+      "ASKING",
+      "THINKING",
+      "INFORMATIVE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "pattern": 70
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "already addressed",
+          "med_today": "already addressed",
+          "med_time": "follow-up only",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "pattern",
+        "rationale": "The history includes a repeated difference or a time pattern.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "pattern": 70
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "already addressed",
+          "med_today": "already addressed",
+          "med_time": "follow-up only",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "pattern",
+        "rationale": "The history includes a repeated difference or a time pattern.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {},
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "missing supporting finding",
+          "movement": "different branch",
+          "med_permission": "already addressed",
+          "med_today": "already addressed",
+          "med_time": "different branch",
+          "pattern": "already addressed",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": null,
+        "rationale": "No relevant question.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [
+      {
+        "source": "self_report",
+        "key": "pattern",
+        "value": "yes",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      }
+    ],
+    "probe": "repeat",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "no eligible question",
+    "passed": true
+  },
+  {
+    "scenario": "Maximum length",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_STATISTICAL_FLAG",
+      "findings": [
+        "flag"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "rest"
+    ],
+    "actual_questions": [
+      "rest"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "rest",
+        "version": "8.0",
+        "option": "no",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "COMPLETED"
+    ],
+    "expressions": [
+      "ASKING",
+      "THINKING",
+      "INFORMATIVE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "rest": 85
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "rest",
+        "rationale": "Record the circumstances of a target difference or statistical flag.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "rest": 85
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "rest",
+        "rationale": "Record the circumstances of a target difference or statistical flag.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [
+      {
+        "source": "self_report",
+        "key": "rest",
+        "value": "no",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      }
+    ],
+    "probe": "limit",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "question limit",
+    "passed": true
+  },
+  {
+    "scenario": "Expired previous answer",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "medications",
+        "repeated"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "med_permission",
+      "med_today"
+    ],
+    "actual_questions": [
+      "med_permission",
+      "med_today"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "med_permission",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "med_today",
+        "version": "8.0",
+        "option": "na",
+        "kind": "not_applicable",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "expressions": [
+      "ENCOURAGING",
+      "THINKING",
+      "ASKING",
+      "THINKING",
+      "INFORMATIVE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "med_permission": 80,
+          "pattern": 70
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_today": "follow-up only",
+          "med_time": "follow-up only",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "med_permission",
+        "rationale": "Medication is documented and the history includes repeated differences.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "med_permission": 80,
+          "pattern": 70
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_today": "follow-up only",
+          "med_time": "follow-up only",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "med_permission",
+        "rationale": "Medication is documented and the history includes repeated differences.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "med_today": 80
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "missing supporting finding",
+          "movement": "different branch",
+          "med_permission": "already addressed",
+          "med_time": "different branch",
+          "pattern": "different branch",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": "med_today",
+        "rationale": "You agreed to describe today's routine.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {},
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "missing supporting finding",
+          "movement": "different branch",
+          "med_permission": "already addressed",
+          "med_today": "already addressed",
+          "med_time": "different branch",
+          "pattern": "different branch",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": null,
+        "rationale": "No relevant question.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [],
+    "probe": "expired",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "no eligible question",
+    "passed": true
+  },
+  {
+    "scenario": "Interrupted session",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_STATISTICAL_FLAG",
+      "findings": [
+        "flag"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "rest",
+      "movement"
+    ],
+    "actual_questions": [
+      "rest",
+      "movement"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "rest",
+        "version": "8.0",
+        "option": "no",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "movement",
+        "version": "8.0",
+        "option": "no",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "expressions": [
+      "ASKING",
+      "THINKING",
+      "ASKING",
+      "THINKING",
+      "INFORMATIVE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "rest": 85
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "rest",
+        "rationale": "Record the circumstances of a target difference or statistical flag.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "rest": 85
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "rest",
+        "rationale": "Record the circumstances of a target difference or statistical flag.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "movement": 90
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "already addressed",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": "movement",
+        "rationale": "Clarify the reported circumstances.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {},
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "already addressed",
+          "movement": "already addressed",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": null,
+        "rationale": "No relevant question.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [
+      {
+        "source": "self_report",
+        "key": "rest",
+        "value": "no",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      },
+      {
+        "source": "self_report",
+        "key": "movement",
+        "value": "no",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      }
+    ],
+    "probe": "resume",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "no eligible question",
+    "passed": true
+  },
+  {
+    "scenario": "Cross-patient rejection",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "within"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "experience"
+    ],
+    "actual_questions": [
+      "experience"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER"
+    ],
+    "expressions": [
+      "ASKING"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [],
+    "probe": "foreign",
+    "final_status": "WAITING_FOR_ANSWER",
+    "expected_status": "WAITING_FOR_ANSWER",
+    "reason": "",
+    "passed": true
+  },
+  {
+    "scenario": "Invalid transition",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "within"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "experience"
+    ],
+    "actual_questions": [
+      "experience"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER"
+    ],
+    "expressions": [
+      "ASKING"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [],
+    "probe": "transition",
+    "final_status": "WAITING_FOR_ANSWER",
+    "expected_status": "WAITING_FOR_ANSWER",
+    "reason": "",
+    "passed": true
+  },
+  {
+    "scenario": "Persistence rollback",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "within"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "experience"
+    ],
+    "actual_questions": [
+      "experience"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER"
+    ],
+    "expressions": [
+      "ASKING"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [],
+    "probe": "rollback",
+    "final_status": "WAITING_FOR_ANSWER",
+    "expected_status": "WAITING_FOR_ANSWER",
+    "reason": "",
+    "passed": true
+  },
+  {
+    "scenario": "Priority tie",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_STATISTICAL_FLAG",
+      "findings": [
+        "within",
+        "flag"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "rest"
+    ],
+    "actual_questions": [
+      "rest"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "rest",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "expressions": [
+      "ASKING",
+      "THINKING",
+      "INFORMATIVE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "rest": 85
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "rest",
+        "rationale": "Record the circumstances of a target difference or statistical flag.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "rest": 85
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "rest",
+        "rationale": "Record the circumstances of a target difference or statistical flag.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {},
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "already addressed",
+          "movement": "different branch",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "experience": "context requirement not met",
+          "steady": "different branch",
+          "difficulty": "different branch"
+        },
+        "selected": null,
+        "rationale": "No relevant question.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [
+      {
+        "source": "self_report",
+        "key": "rest",
+        "value": "yes",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      }
+    ],
+    "probe": "tie",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "no eligible question",
+    "passed": true
+  },
+  {
+    "scenario": "Finish interaction",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "within"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "experience"
+    ],
+    "actual_questions": [
+      "experience"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "experience",
+        "version": "8.0",
+        "option": "finish",
+        "kind": "skipped",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "CANCELLED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "CANCELLED"
+    ],
+    "expressions": [
+      "ASKING",
+      "THINKING",
+      "IDLE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [],
+    "probe": "",
+    "final_status": "CANCELLED",
+    "expected_status": "CANCELLED",
+    "reason": "finished by user",
+    "passed": true
+  },
+  {
+    "scenario": "Medication permission declined",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "repeated",
+        "medications"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "med_permission"
+    ],
+    "actual_questions": [
+      "med_permission"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "med_permission",
+        "version": "8.0",
+        "option": "later",
+        "kind": "declined",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SKIPPED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SKIPPED"
+    ],
+    "expressions": [
+      "ENCOURAGING",
+      "THINKING",
+      "IDLE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "med_permission": 80,
+          "pattern": 70
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_today": "follow-up only",
+          "med_time": "follow-up only",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "med_permission",
+        "rationale": "Medication is documented and the history includes repeated differences.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "med_permission": 80,
+          "pattern": 70
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_today": "follow-up only",
+          "med_time": "follow-up only",
+          "routine": "context requirement not met",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "med_permission",
+        "rationale": "Medication is documented and the history includes repeated differences.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [],
+    "probe": "",
+    "final_status": "SKIPPED",
+    "expected_status": "SKIPPED",
+    "reason": "later",
+    "passed": true
+  },
+  {
+    "scenario": "Schedule routine",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "schedule",
+        "schedule_result"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "routine",
+      "difficulty"
+    ],
+    "actual_questions": [
+      "routine",
+      "difficulty"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "routine",
+        "version": "8.0",
+        "option": "no",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "difficulty",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_FOLLOW_UP",
+      "COMPLETED"
+    ],
+    "expressions": [
+      "ASKING",
+      "THINKING",
+      "ASKING",
+      "THINKING",
+      "INFORMATIVE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "routine": 60
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "routine",
+        "rationale": "A documented schedule has closed opportunities.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "routine": 60
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "experience": "missing supporting finding",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "routine",
+        "rationale": "A documented schedule has closed opportunities.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "difficulty": 70
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "missing supporting finding",
+          "movement": "different branch",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "already addressed",
+          "experience": "missing supporting finding",
+          "steady": "different branch"
+        },
+        "selected": "difficulty",
+        "rationale": "You mentioned difficulty taking this reading.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {},
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "different branch",
+          "rest": "missing supporting finding",
+          "movement": "different branch",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "already addressed",
+          "experience": "missing supporting finding",
+          "steady": "different branch",
+          "difficulty": "already addressed"
+        },
+        "selected": null,
+        "rationale": "No relevant question.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [
+      {
+        "source": "self_report",
+        "key": "routine",
+        "value": "no",
+        "validity": "day",
+        "at": "2025-06-15T12:00:00+00:00"
+      },
+      {
+        "source": "self_report",
+        "key": "difficulty",
+        "value": "yes",
+        "validity": "reading",
+        "at": "2025-06-15T12:00:00+00:00"
+      }
+    ],
+    "probe": "",
+    "final_status": "COMPLETED",
+    "expected_status": "COMPLETED",
+    "reason": "no eligible question",
+    "passed": true
+  },
+  {
+    "scenario": "Private response",
+    "initial_context": {
+      "patient": 1,
+      "measurement": 3,
+      "day": "2025-06-15",
+      "action": "EXPLAIN_TARGETS",
+      "findings": [
+        "within"
+      ],
+      "evidence": {},
+      "previous": [],
+      "declined": false
+    },
+    "expected_questions": [
+      "experience"
+    ],
+    "actual_questions": [
+      "experience"
+    ],
+    "answers": [
+      {
+        "question": "invite",
+        "version": "8.0",
+        "option": "yes",
+        "kind": "answered",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      },
+      {
+        "question": "experience",
+        "version": "8.0",
+        "option": "private",
+        "kind": "declined",
+        "timestamp": "2025-06-15T12:00:00+00:00",
+        "source": "self_report"
+      }
+    ],
+    "expected_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SKIPPED"
+    ],
+    "actual_transitions": [
+      "IDLE",
+      "SELECTING_QUESTION",
+      "INVITING",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SELECTING_QUESTION",
+      "ASKING",
+      "WAITING_FOR_ANSWER",
+      "VALIDATING_ANSWER",
+      "PROCESSING_ANSWER",
+      "SKIPPED"
+    ],
+    "expressions": [
+      "ASKING",
+      "THINKING",
+      "IDLE"
+    ],
+    "selections": [
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "reserved invitation",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      },
+      {
+        "eligible": {
+          "experience": 50
+        },
+        "excluded": {
+          "invite": "already addressed",
+          "verify": "different action",
+          "device": "follow-up only",
+          "rest": "missing supporting finding",
+          "movement": "follow-up only",
+          "med_permission": "missing supporting finding",
+          "med_today": "context requirement not met",
+          "med_time": "context requirement not met",
+          "pattern": "missing supporting finding",
+          "routine": "context requirement not met",
+          "steady": "follow-up only",
+          "difficulty": "follow-up only"
+        },
+        "selected": "experience",
+        "rationale": "Record how this measurement went.",
+        "bank_version": "8.0"
+      }
+    ],
+    "facts": [],
+    "probe": "",
+    "final_status": "SKIPPED",
+    "expected_status": "SKIPPED",
+    "reason": "private",
+    "passed": true
+  }
+]

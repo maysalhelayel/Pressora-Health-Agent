@@ -1,0 +1,211 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "logical_cpus": 12,
+    "python": "3.12.2",
+    "versions": {
+      "scikit-learn": "1.6.1",
+      "numpy": "2.2.6",
+      "reportlab": "4.4.4",
+      "sqlalchemy": "2.0.48",
+      "flet": "0.28.3"
+    },
+    "repeats": 3,
+    "warmup": 1,
+    "timeout": null
+  },
+  "before": {
+    "initial_ms": 175.38470000727102,
+    "login_ms": 498.0554999783635,
+    "submit_ms": 1993.816300004255,
+    "trends_ms": 414.26790005061775,
+    "report_navigation_ms": 142.60199997806922,
+    "report_ms": 131.8885000073351
+  },
+  "after": {
+    "initial_ms": 136.997000023257,
+    "login_ms": 311.7655999958515,
+    "submit_ms": 232.22920001717284,
+    "trends_ms": 107.31170000508428,
+    "report_navigation_ms": 41.29419999662787,
+    "report_ms": 51.22599995229393
+  },
+  "motion": {
+    "analysis": {
+      "samples": 16,
+      "encoded_frames": 15,
+      "duration_ms": 4089
+    },
+    "dialogue": {
+      "samples": 10,
+      "encoded_frames": 7,
+      "duration_ms": 1592
+    },
+    "greeting": {
+      "samples": 14,
+      "encoded_frames": 13,
+      "duration_ms": 2707
+    },
+    "idle": {
+      "samples": 34,
+      "encoded_frames": 27,
+      "duration_ms": 7410
+    },
+    "navigation": {
+      "samples": 14,
+      "encoded_frames": 5,
+      "duration_ms": 2757
+    },
+    "preview": {
+      "samples": 14,
+      "encoded_frames": 10,
+      "duration_ms": 2810
+    },
+    "reduced": {
+      "samples": 10,
+      "encoded_frames": 1,
+      "duration_ms": 1521
+    },
+    "reminder": {
+      "samples": 14,
+      "encoded_frames": 12,
+      "duration_ms": 2864
+    },
+    "saving": {
+      "samples": 16,
+      "encoded_frames": 5,
+      "duration_ms": 2851
+    },
+    "step": {
+      "samples": 10,
+      "encoded_frames": 10,
+      "duration_ms": 1806
+    }
+  },
+  "service_medians_ms": {
+    "30": {
+      "login_profile": 137.1099,
+      "validation": 0.0126,
+      "submission": 39.3966,
+      "patterns_including_forest": 15.6597,
+      "forest": 3.4987,
+      "chaining": 0.3804,
+      "question": 0.0894,
+      "reminder": 26.1731,
+      "report": 59.4989,
+      "pdf": 60.8717
+    },
+    "100": {
+      "login_profile": 157.2286,
+      "validation": 0.0093,
+      "submission": 224.3228,
+      "patterns_including_forest": 248.5104,
+      "forest": 379.271,
+      "chaining": 0.4533,
+      "question": 0.073,
+      "reminder": 29.1183,
+      "report": 636.7498,
+      "pdf": 97.5994
+    },
+    "1000": {
+      "login_profile": 140.5528,
+      "validation": 0.0097,
+      "submission": 452.952,
+      "patterns_including_forest": 318.9413,
+      "forest": 184.0955,
+      "chaining": 0.2647,
+      "question": 0.0543,
+      "reminder": 39.2255,
+      "report": 774.2552,
+      "pdf": 621.9226
+    },
+    "5000": {
+      "login_profile": 89.6684,
+      "validation": 0.0075,
+      "submission": 1768.4844,
+      "patterns_including_forest": 1064.3486,
+      "forest": 447.3156,
+      "chaining": 0.3283,
+      "question": 0.0661,
+      "reminder": 243.8364,
+      "report": 1819.3117,
+      "pdf": 2972.8354
+    },
+    "10000": {
+      "login_profile": 81.5772,
+      "validation": 0.0088,
+      "submission": 1307.6617,
+      "patterns_including_forest": 592.4477,
+      "forest": 201.8445,
+      "chaining": 0.225,
+      "question": 0.0457,
+      "reminder": 242.9787,
+      "report": 1908.7399,
+      "pdf": 6671.5598
+    }
+  },
+  "method": "Single controller dispatch samples in local Chrome on separate synthetic databases. Browser launch, paint and animation completion excluded. Report preview sampled every 20 ms. Different host load. Service benchmarks include one warm-up and three timed calls. Encoded motion frames may merge identical browser samples.",
+  "previous_service_medians_ms": {
+    "30": {
+      "login_profile": 110.8221,
+      "validation": 0.0115,
+      "submission": 31.9098,
+      "patterns_including_forest": 7.626,
+      "forest": 1.0663,
+      "chaining": 0.2261,
+      "question": 0.0492,
+      "reminder": 13.9036,
+      "report": 33.1031,
+      "pdf": 43.0306
+    },
+    "100": {
+      "login_profile": 182.6598,
+      "validation": 0.025,
+      "submission": 165.8586,
+      "patterns_including_forest": 130.1704,
+      "forest": 133.0978,
+      "chaining": 0.472,
+      "question": 0.0919,
+      "reminder": 14.1213,
+      "report": 288.2678,
+      "pdf": 69.1808
+    },
+    "1000": {
+      "login_profile": 102.797,
+      "validation": 0.0068,
+      "submission": 259.5711,
+      "patterns_including_forest": 198.5079,
+      "forest": 126.4434,
+      "chaining": 0.2218,
+      "question": 0.0457,
+      "reminder": 26.9055,
+      "report": 426.0316,
+      "pdf": 491.9525
+    },
+    "5000": {
+      "login_profile": 81.6102,
+      "validation": 0.0096,
+      "submission": 758.7817,
+      "patterns_including_forest": 361.0961,
+      "forest": 150.6737,
+      "chaining": 0.2261,
+      "question": 0.0451,
+      "reminder": 179.672,
+      "report": 1053.1047,
+      "pdf": 2541.939
+    },
+    "10000": {
+      "login_profile": 85.4849,
+      "validation": 0.0068,
+      "submission": 1284.8973,
+      "patterns_including_forest": 623.1083,
+      "forest": 189.3326,
+      "chaining": 0.2369,
+      "question": 0.0447,
+      "reminder": 310.8508,
+      "report": 1808.8368,
+      "pdf": 5416.1122
+    }
+  }
+}

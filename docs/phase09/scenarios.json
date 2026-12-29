@@ -1,0 +1,1026 @@
+[
+  {
+    "scenario": "Approved activation",
+    "expected": "executed",
+    "actual": "executed",
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [
+        "urgent guidance"
+      ],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": true,
+          "reason": "",
+          "explanation": "A test token matched.",
+          "message": "Synthetic routing test",
+          "citation": "Synthetic lab \u2014 Routing fixture",
+          "approval": "verified",
+          "outcome": "executed",
+          "evidence_status": "verified"
+        }
+      ],
+      "primary_message": "Synthetic routing test"
+    }
+  },
+  {
+    "scenario": "Pending rejection",
+    "expected": "unapproved rule",
+    "actual": "unapproved rule",
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": false,
+          "reason": "unapproved rule",
+          "explanation": "A test token matched.",
+          "message": "",
+          "citation": "",
+          "approval": "pending review",
+          "outcome": "excluded",
+          "evidence_status": "not evaluated"
+        }
+      ],
+      "primary_message": ""
+    }
+  },
+  {
+    "scenario": "Expired source",
+    "expected": "expired source",
+    "actual": "expired source",
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": false,
+          "reason": "expired source",
+          "explanation": "A test token matched.",
+          "message": "",
+          "citation": "",
+          "approval": "verified",
+          "outcome": "excluded",
+          "evidence_status": "not evaluated"
+        }
+      ],
+      "primary_message": ""
+    }
+  },
+  {
+    "scenario": "Missing source",
+    "expected": "missing source",
+    "actual": "missing source",
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [],
+          "priority": "urgent guidance",
+          "active": false,
+          "reason": "missing source",
+          "explanation": "A test token matched.",
+          "message": "",
+          "citation": "",
+          "approval": "verified",
+          "outcome": "excluded",
+          "evidence_status": "not evaluated"
+        }
+      ],
+      "primary_message": ""
+    }
+  },
+  {
+    "scenario": "Invalid measurement",
+    "expected": "invalid measurement",
+    "actual": "invalid measurement",
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": true,
+          "reason": "invalid measurement",
+          "explanation": "A test token matched.",
+          "message": "",
+          "citation": "",
+          "approval": "verified",
+          "outcome": "excluded",
+          "evidence_status": "invalid measurement"
+        }
+      ],
+      "primary_message": ""
+    }
+  },
+  {
+    "scenario": "Inconsistent pressure",
+    "expected": "invalid measurement",
+    "actual": "invalid measurement",
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": true,
+          "reason": "invalid measurement",
+          "explanation": "A test token matched.",
+          "message": "",
+          "citation": "",
+          "approval": "verified",
+          "outcome": "excluded",
+          "evidence_status": "invalid measurement"
+        }
+      ],
+      "primary_message": ""
+    }
+  },
+  {
+    "scenario": "Insufficient evidence",
+    "expected": "insufficient",
+    "actual": "insufficient",
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": true,
+          "reason": "insufficient",
+          "explanation": "A test token matched.",
+          "message": "",
+          "citation": "",
+          "approval": "verified",
+          "outcome": "excluded",
+          "evidence_status": "insufficient"
+        }
+      ],
+      "primary_message": ""
+    }
+  },
+  {
+    "scenario": "Patient isolation",
+    "expected": "ownership mismatch",
+    "actual": "ownership mismatch",
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 3,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": true,
+          "reason": "ownership mismatch",
+          "explanation": "A test token matched.",
+          "message": "",
+          "citation": "",
+          "approval": "verified",
+          "outcome": "excluded",
+          "evidence_status": "ownership mismatch"
+        }
+      ],
+      "primary_message": ""
+    }
+  },
+  {
+    "scenario": "Historical exclusion",
+    "expected": "insufficient",
+    "actual": "insufficient",
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [
+        [
+          1,
+          "ineligible history"
+        ]
+      ],
+      "order": [],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": true,
+          "reason": "insufficient",
+          "explanation": "A test token matched.",
+          "message": "",
+          "citation": "",
+          "approval": "verified",
+          "outcome": "excluded",
+          "evidence_status": "insufficient"
+        }
+      ],
+      "primary_message": ""
+    }
+  },
+  {
+    "scenario": "Statistical anomaly alone",
+    "expected": "missing",
+    "actual": "missing",
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [
+        "statistics"
+      ],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": true,
+          "reason": "missing",
+          "explanation": "A test token matched.",
+          "message": "",
+          "citation": "",
+          "approval": "verified",
+          "outcome": "excluded",
+          "evidence_status": "missing"
+        }
+      ],
+      "primary_message": ""
+    }
+  },
+  {
+    "scenario": "Physician comparison",
+    "expected": [
+      "target comparison"
+    ],
+    "actual": [
+      "target comparison"
+    ],
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [
+        "target comparison"
+      ],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": true,
+          "reason": "missing",
+          "explanation": "A test token matched.",
+          "message": "",
+          "citation": "",
+          "approval": "verified",
+          "outcome": "excluded",
+          "evidence_status": "missing"
+        }
+      ],
+      "primary_message": ""
+    }
+  },
+  {
+    "scenario": "Compatible messages",
+    "expected": [
+      "TEST-R",
+      "TEST-I"
+    ],
+    "actual": [
+      "TEST-R",
+      "TEST-I"
+    ],
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [
+        "urgent guidance",
+        "safety information"
+      ],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": true,
+          "reason": "",
+          "explanation": "A test token matched.",
+          "message": "Synthetic routing test",
+          "citation": "Synthetic lab \u2014 Routing fixture",
+          "approval": "verified",
+          "outcome": "executed",
+          "evidence_status": "verified"
+        },
+        {
+          "rule": "TEST-I",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "safety information",
+          "active": true,
+          "reason": "",
+          "explanation": "A test token matched.",
+          "message": "Synthetic routing test",
+          "citation": "Synthetic lab \u2014 Routing fixture",
+          "approval": "verified",
+          "outcome": "executed",
+          "evidence_status": "verified"
+        }
+      ],
+      "primary_message": "Synthetic routing test"
+    }
+  },
+  {
+    "scenario": "Safety priority",
+    "expected": [
+      "urgent guidance",
+      "safety information",
+      "measurement verification",
+      "target comparison",
+      "statistics",
+      "education",
+      "interaction"
+    ],
+    "actual": [
+      "urgent guidance",
+      "safety information",
+      "measurement verification",
+      "target comparison",
+      "statistics",
+      "education",
+      "interaction"
+    ],
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [
+        "urgent guidance",
+        "safety information",
+        "measurement verification",
+        "target comparison",
+        "statistics",
+        "education",
+        "interaction"
+      ],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": true,
+          "reason": "",
+          "explanation": "A test token matched.",
+          "message": "Synthetic routing test",
+          "citation": "Synthetic lab \u2014 Routing fixture",
+          "approval": "verified",
+          "outcome": "executed",
+          "evidence_status": "verified"
+        },
+        {
+          "rule": "TEST-I",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "safety information",
+          "active": true,
+          "reason": "",
+          "explanation": "A test token matched.",
+          "message": "Synthetic routing test",
+          "citation": "Synthetic lab \u2014 Routing fixture",
+          "approval": "verified",
+          "outcome": "executed",
+          "evidence_status": "verified"
+        }
+      ],
+      "primary_message": "Synthetic routing test"
+    }
+  },
+  {
+    "scenario": "Contradictory evidence",
+    "expected": "contradictory",
+    "actual": "contradictory",
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": true,
+          "reason": "contradictory",
+          "explanation": "A test token matched.",
+          "message": "",
+          "citation": "",
+          "approval": "verified",
+          "outcome": "excluded",
+          "evidence_status": "contradictory"
+        }
+      ],
+      "primary_message": ""
+    }
+  },
+  {
+    "scenario": "Stale context",
+    "expected": "stale",
+    "actual": "stale",
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": true,
+          "reason": "stale",
+          "explanation": "A test token matched.",
+          "message": "",
+          "citation": "",
+          "approval": "verified",
+          "outcome": "excluded",
+          "evidence_status": "stale"
+        }
+      ],
+      "primary_message": ""
+    }
+  },
+  {
+    "scenario": "Unavailable source",
+    "expected": "unavailable source",
+    "actual": "unavailable source",
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": false,
+          "reason": "unavailable source",
+          "explanation": "A test token matched.",
+          "message": "",
+          "citation": "",
+          "approval": "verified",
+          "outcome": "excluded",
+          "evidence_status": "not evaluated"
+        }
+      ],
+      "primary_message": ""
+    }
+  },
+  {
+    "scenario": "Disabled rule",
+    "expected": "disabled",
+    "actual": "disabled",
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": false,
+          "reason": "disabled",
+          "explanation": "A test token matched.",
+          "message": "",
+          "citation": "",
+          "approval": "verified",
+          "outcome": "excluded",
+          "evidence_status": "not evaluated"
+        }
+      ],
+      "primary_message": ""
+    }
+  },
+  {
+    "scenario": "Changed revision",
+    "expected": "no current approval",
+    "actual": "no current approval",
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "2",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": false,
+          "reason": "no current approval",
+          "explanation": "A test token matched.",
+          "message": "",
+          "citation": "",
+          "approval": "verified",
+          "outcome": "excluded",
+          "evidence_status": "not evaluated"
+        }
+      ],
+      "primary_message": ""
+    }
+  },
+  {
+    "scenario": "Transaction failure",
+    "expected": "rolled back",
+    "actual": "rolled back",
+    "passed": true
+  },
+  {
+    "scenario": "Dialogue hold",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [
+        "urgent guidance"
+      ],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": true,
+          "reason": "",
+          "explanation": "A test token matched.",
+          "message": "Synthetic routing test",
+          "citation": "Synthetic lab \u2014 Routing fixture",
+          "approval": "verified",
+          "outcome": "executed",
+          "evidence_status": "verified"
+        }
+      ],
+      "primary_message": "Synthetic routing test"
+    }
+  },
+  {
+    "scenario": "Robot precedence",
+    "expected": "serious",
+    "actual": "serious",
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [
+        "urgent guidance"
+      ],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": true,
+          "reason": "",
+          "explanation": "A test token matched.",
+          "message": "Synthetic routing test",
+          "citation": "Synthetic lab \u2014 Routing fixture",
+          "approval": "verified",
+          "outcome": "executed",
+          "evidence_status": "verified"
+        }
+      ],
+      "primary_message": "Synthetic routing test"
+    }
+  },
+  {
+    "scenario": "No eligible rule",
+    "expected": 0,
+    "actual": 0,
+    "passed": true,
+    "audit": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 2
+      },
+      "timestamp": "2026-01-10T00:00:00+00:00",
+      "references": [
+        "test-token"
+      ],
+      "included": [],
+      "excluded": [],
+      "order": [],
+      "outcomes": [
+        {
+          "rule": "TEST-R",
+          "version": "1",
+          "knowledge": [
+            [
+              "TEST-K",
+              "1"
+            ]
+          ],
+          "sources": [
+            "TEST"
+          ],
+          "priority": "urgent guidance",
+          "active": true,
+          "reason": "excluded",
+          "explanation": "A test token matched.",
+          "message": "",
+          "citation": "",
+          "approval": "verified",
+          "outcome": "excluded",
+          "evidence_status": "excluded"
+        }
+      ],
+      "primary_message": ""
+    }
+  }
+]

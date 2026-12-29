@@ -1,0 +1,4356 @@
+[
+  {
+    "scenario": "Scheduled due",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "scheduled",
+    "actual_trigger": "scheduled",
+    "expected_action": "offer reading",
+    "actual_action": "offer reading",
+    "expected_outcome": "presented",
+    "outcome": "presented",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:00:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "presented",
+          "created": "2030-01-10T05:00:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            }
+          ],
+          "count": 1,
+          "session": "sample",
+          "presented": "2030-01-10T05:00:00+00:00",
+          "trigger": "scheduled",
+          "version": "10.0",
+          "action": "offer reading"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        }
+      ],
+      "last": "2030-01-10T05:00:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Upcoming",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T04:59:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "",
+    "outcome": "",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T04:59:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T04:59:00+00:00",
+      "reminders": {},
+      "seen": [],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T04:59:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "scheduled": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": null,
+            "action": null
+          }
+        }
+      ]
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Completed suppression",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": 17,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "",
+    "outcome": "",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:00:00+00:00",
+      "reminders": {},
+      "seen": [],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "scheduled": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": null,
+            "action": null
+          }
+        }
+      ]
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Multiple times",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00",
+        "10:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T07:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 07:00:00+00:00",
+            "close": "2030-01-10 07:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 07:00:00+00:00",
+            "close": "2030-01-11 07:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "scheduled",
+    "actual_trigger": "scheduled",
+    "expected_action": "offer reading",
+    "actual_action": "offer reading",
+    "expected_outcome": "presented",
+    "outcome": "presented",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T07:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T07:00:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T07:00:00+00:00": {
+          "state": "presented",
+          "created": "2030-01-10T07:00:00+00:00",
+          "due": "2030-01-10T07:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T07:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T07:00:00+00:00",
+              "reason": "schedule reached"
+            }
+          ],
+          "count": 1,
+          "session": "sample",
+          "presented": "2030-01-10T07:00:00+00:00",
+          "trigger": "scheduled",
+          "version": "10.0",
+          "action": "offer reading"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T07:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T07:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T07:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        }
+      ],
+      "last": "2030-01-10T07:00:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Accept",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      },
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "REMINDER_ACCEPTED",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+      }
+    ],
+    "expected_trigger": "scheduled",
+    "actual_trigger": "scheduled",
+    "expected_action": "offer reading",
+    "actual_action": "offer reading",
+    "expected_outcome": "accepted",
+    "outcome": "accepted",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ],
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "REMINDER_ACCEPTED",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "latest": "2030-01-10T05:00:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "accepted",
+          "created": "2030-01-10T05:00:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "presented",
+              "after": "accepted",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "REMINDER_ACCEPTED"
+            }
+          ],
+          "count": 1,
+          "session": "sample",
+          "presented": "2030-01-10T05:00:00+00:00",
+          "trigger": "scheduled",
+          "version": "10.0",
+          "action": "offer reading",
+          "response": "REMINDER_ACCEPTED"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        },
+        {
+          "event": "REMINDER_ACCEPTED",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "key": "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+            "response": "REMINDER_ACCEPTED",
+            "state": "accepted"
+          }
+        }
+      ],
+      "last": "2030-01-10T05:00:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Defer",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      },
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "REMINDER_DEFERRED",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+      }
+    ],
+    "expected_trigger": "scheduled",
+    "actual_trigger": "scheduled",
+    "expected_action": "offer reading",
+    "actual_action": "offer reading",
+    "expected_outcome": "deferred",
+    "outcome": "deferred",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ],
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "REMINDER_DEFERRED",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "latest": "2030-01-10T05:00:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "deferred",
+          "created": "2030-01-10T05:00:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "presented",
+              "after": "deferred",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "REMINDER_DEFERRED"
+            }
+          ],
+          "count": 1,
+          "session": "sample",
+          "presented": "2030-01-10T05:00:00+00:00",
+          "trigger": "scheduled",
+          "version": "10.0",
+          "action": "offer reading",
+          "deferred_until": "2030-01-10T05:15:00+00:00",
+          "response": "REMINDER_DEFERRED"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        },
+        {
+          "event": "REMINDER_DEFERRED",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "key": "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+            "response": "REMINDER_DEFERRED",
+            "state": "deferred"
+          }
+        }
+      ],
+      "last": "2030-01-10T05:00:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Deferred due",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      },
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "REMINDER_DEFERRED",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+      },
+      {
+        "at": "2030-01-10T05:15:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "deferred",
+    "actual_trigger": "deferred",
+    "expected_action": "offer reading",
+    "actual_action": "offer reading",
+    "expected_outcome": "presented",
+    "outcome": "presented",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:15:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:15:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "presented",
+          "created": "2030-01-10T05:00:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "presented",
+              "after": "deferred",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "REMINDER_DEFERRED"
+            },
+            {
+              "before": "deferred",
+              "after": "due",
+              "at": "2030-01-10T05:15:00+00:00",
+              "reason": "requested time reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T05:15:00+00:00",
+              "reason": "requested time reached"
+            }
+          ],
+          "count": 2,
+          "session": "sample",
+          "presented": "2030-01-10T05:15:00+00:00",
+          "trigger": "deferred",
+          "version": "10.0",
+          "action": "offer reading",
+          "deferred_until": "2030-01-10T05:15:00+00:00",
+          "response": "REMINDER_DEFERRED"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ],
+        [
+          "deferred",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        },
+        {
+          "event": "REMINDER_DEFERRED",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "key": "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+            "response": "REMINDER_DEFERRED",
+            "state": "deferred"
+          }
+        },
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:15:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "deferred",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                0,
+                "requested time reached"
+              ]
+            ],
+            "excluded": {
+              "scheduled": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "deferred",
+            "action": "offer reading"
+          }
+        }
+      ],
+      "last": "2030-01-10T05:15:00+00:00",
+      "counts": {
+        "sample": 2
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Dismiss",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      },
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "REMINDER_DISMISSED",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+      }
+    ],
+    "expected_trigger": "scheduled",
+    "actual_trigger": "scheduled",
+    "expected_action": "offer reading",
+    "actual_action": "offer reading",
+    "expected_outcome": "dismissed",
+    "outcome": "dismissed",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ],
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "REMINDER_DISMISSED",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "latest": "2030-01-10T05:00:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "dismissed",
+          "created": "2030-01-10T05:00:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "presented",
+              "after": "dismissed",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "REMINDER_DISMISSED"
+            }
+          ],
+          "count": 1,
+          "session": "sample",
+          "presented": "2030-01-10T05:00:00+00:00",
+          "trigger": "scheduled",
+          "version": "10.0",
+          "action": "offer reading",
+          "response": "REMINDER_DISMISSED"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        },
+        {
+          "event": "REMINDER_DISMISSED",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "key": "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+            "response": "REMINDER_DISMISSED",
+            "state": "dismissed"
+          }
+        }
+      ],
+      "last": "2030-01-10T05:00:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Duplicate suppression",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      },
+      {
+        "at": "2030-01-10T05:01:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "presented",
+    "outcome": "presented",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:01:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:01:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "presented",
+          "created": "2030-01-10T05:00:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            }
+          ],
+          "count": 1,
+          "session": "sample",
+          "presented": "2030-01-10T05:00:00+00:00",
+          "trigger": "scheduled",
+          "version": "10.0",
+          "action": "offer reading"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        },
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:01:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [],
+            "excluded": {
+              "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": "presented",
+              "deferred": "no eligible evidence",
+              "scheduled": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": null,
+            "action": null
+          }
+        }
+      ],
+      "last": "2030-01-10T05:00:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Closed",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:31:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "closed",
+    "actual_trigger": "closed",
+    "expected_action": "show schedule note",
+    "actual_action": "show schedule note",
+    "expected_outcome": "",
+    "outcome": "",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:31:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:31:00+00:00",
+      "reminders": {},
+      "seen": [
+        [
+          "closed",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:31:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "closed",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                3,
+                "recent unmatched closed slot"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "scheduled": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "closed",
+            "action": "show schedule note"
+          }
+        }
+      ],
+      "last": "2030-01-10T05:31:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "No schedule",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": []
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "",
+    "outcome": "",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:00:00+00:00",
+      "reminders": {},
+      "seen": [],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "scheduled": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": null,
+            "action": null
+          }
+        }
+      ]
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Revision",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      },
+      {
+        "at": "2030-01-10T05:01:00+00:00",
+        "event": "SCHEDULE_UPDATED",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": false
+          },
+          {
+            "revision": "2030-01-10T05:00:10+00:00",
+            "due": "2030-01-10 11:00:00+00:00",
+            "close": "2030-01-10 11:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "cancelled",
+    "outcome": "cancelled",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:01:00+00:00",
+          "SCHEDULE_UPDATED",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:01:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "cancelled",
+          "created": "2030-01-10T05:00:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "presented",
+              "after": "cancelled",
+              "at": "2030-01-10T05:01:00+00:00",
+              "reason": "schedule replaced"
+            }
+          ],
+          "count": 1,
+          "session": "sample",
+          "presented": "2030-01-10T05:00:00+00:00",
+          "trigger": "scheduled",
+          "version": "10.0",
+          "action": "offer reading",
+          "termination": "schedule replaced"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        },
+        {
+          "event": "SCHEDULE_UPDATED",
+          "at": "2030-01-10T05:01:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "scheduled": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": null,
+            "action": null
+          }
+        }
+      ],
+      "last": "2030-01-10T05:00:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Midnight",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "00:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T21:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 21:00:00+00:00",
+            "close": "2030-01-10 21:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 21:00:00+00:00",
+            "close": "2030-01-11 21:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "scheduled",
+    "actual_trigger": "scheduled",
+    "expected_action": "offer reading",
+    "actual_action": "offer reading",
+    "expected_outcome": "presented",
+    "outcome": "presented",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T21:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T21:00:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T21:00:00+00:00": {
+          "state": "presented",
+          "created": "2030-01-10T21:00:00+00:00",
+          "due": "2030-01-10T21:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T21:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T21:00:00+00:00",
+              "reason": "schedule reached"
+            }
+          ],
+          "count": 1,
+          "session": "sample",
+          "presented": "2030-01-10T21:00:00+00:00",
+          "trigger": "scheduled",
+          "version": "10.0",
+          "action": "offer reading"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T21:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T21:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T21:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        }
+      ],
+      "last": "2030-01-10T21:00:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Resume",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": false,
+          "ready": true,
+          "resting": false,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      },
+      {
+        "at": "2030-01-10T05:05:00+00:00",
+        "event": "APPLICATION_RESUMED",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "scheduled",
+    "actual_trigger": "scheduled",
+    "expected_action": "offer reading",
+    "actual_action": "offer reading",
+    "expected_outcome": "presented",
+    "outcome": "presented",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:05:00+00:00",
+          "APPLICATION_RESUMED",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:05:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "presented",
+          "created": "2030-01-10T05:05:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:05:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T05:05:00+00:00",
+              "reason": "schedule reached"
+            }
+          ],
+          "count": 1,
+          "session": "sample",
+          "presented": "2030-01-10T05:05:00+00:00",
+          "trigger": "scheduled",
+          "version": "10.0",
+          "action": "offer reading"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "APPLICATION_RESUMED",
+          "at": "2030-01-10T05:05:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        }
+      ],
+      "last": "2030-01-10T05:05:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Expired",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      },
+      {
+        "at": "2030-01-10T05:31:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "expired",
+    "outcome": "expired",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:31:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:31:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "expired",
+          "created": "2030-01-10T05:00:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "presented",
+              "after": "expired",
+              "at": "2030-01-10T05:31:00+00:00",
+              "reason": "window closed"
+            }
+          ],
+          "count": 1,
+          "session": "sample",
+          "presented": "2030-01-10T05:00:00+00:00",
+          "trigger": "scheduled",
+          "version": "10.0",
+          "action": "offer reading",
+          "termination": "window closed"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        },
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:31:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "scheduled": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": null,
+            "action": null
+          }
+        }
+      ],
+      "last": "2030-01-10T05:00:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Measurement protection",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": false,
+          "resting": false,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "due",
+    "outcome": "due",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:00:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "due",
+          "created": "2030-01-10T05:00:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            }
+          ],
+          "count": 0
+        }
+      },
+      "seen": [],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": false,
+            "resting": false,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "scheduled": "protected interaction",
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": null,
+            "action": null
+          }
+        }
+      ]
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Dialogue protection",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": false,
+          "resting": false,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "due",
+    "outcome": "due",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:00:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "due",
+          "created": "2030-01-10T05:00:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            }
+          ],
+          "count": 0
+        }
+      },
+      "seen": [],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": false,
+            "resting": false,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "scheduled": "protected interaction",
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": null,
+            "action": null
+          }
+        }
+      ]
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Follow-up",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": []
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "invitation",
+          "limited": true,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "follow_up",
+    "actual_trigger": "follow_up",
+    "expected_action": "offer check-in",
+    "actual_action": "offer check-in",
+    "expected_outcome": "",
+    "outcome": "",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:00:00+00:00",
+      "reminders": {},
+      "seen": [
+        [
+          "follow_up",
+          "invitation"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "follow_up",
+                "invitation",
+                2,
+                "validated pending invitation"
+              ],
+              [
+                "limited",
+                "2030-01-10",
+                4,
+                "insufficient history"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "scheduled": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "follow_up",
+            "action": "offer check-in"
+          }
+        }
+      ],
+      "last": "2030-01-10T05:00:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Declined follow-up",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": []
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "DIALOGUE_DECLINED",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": false,
+          "follow": "declined",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [],
+        "response": ""
+      },
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "",
+    "outcome": "",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "DIALOGUE_DECLINED",
+          ""
+        ],
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:00:00+00:00",
+      "reminders": {},
+      "seen": [],
+      "audit": [
+        {
+          "event": "DIALOGUE_DECLINED",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": false,
+            "candidates": [
+              [
+                "follow_up",
+                "declined",
+                2,
+                "validated pending invitation"
+              ]
+            ],
+            "excluded": {
+              "follow_up": "protected interaction",
+              "deferred": "no eligible evidence",
+              "scheduled": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": null,
+            "action": null
+          }
+        },
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "scheduled": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": null,
+            "action": null
+          }
+        }
+      ]
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Competing triggers",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "invitation",
+          "limited": true,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "scheduled",
+    "actual_trigger": "scheduled",
+    "expected_action": "offer reading",
+    "actual_action": "offer reading",
+    "expected_outcome": "presented",
+    "outcome": "presented",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:00:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "presented",
+          "created": "2030-01-10T05:00:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            }
+          ],
+          "count": 1,
+          "session": "sample",
+          "presented": "2030-01-10T05:00:00+00:00",
+          "trigger": "scheduled",
+          "version": "10.0",
+          "action": "offer reading"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ],
+              [
+                "follow_up",
+                "invitation",
+                2,
+                "validated pending invitation"
+              ],
+              [
+                "limited",
+                "2030-01-10",
+                4,
+                "insufficient history"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        }
+      ],
+      "last": "2030-01-10T05:00:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Safety takes priority",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": false,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": [
+            "urgent guidance"
+          ]
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "due",
+    "outcome": "due",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:00:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "due",
+          "created": "2030-01-10T05:00:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            }
+          ],
+          "count": 0
+        }
+      },
+      "seen": [],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [
+              "urgent guidance"
+            ],
+            "ready": true,
+            "resting": false,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "scheduled": "safety priority",
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": null,
+            "action": null
+          }
+        }
+      ]
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Pending rule disabled",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": false,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "scheduled",
+    "actual_trigger": "scheduled",
+    "expected_action": "offer reading",
+    "actual_action": "offer reading",
+    "expected_outcome": "presented",
+    "outcome": "presented",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:00:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "presented",
+          "created": "2030-01-10T05:00:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            }
+          ],
+          "count": 1,
+          "session": "sample",
+          "presented": "2030-01-10T05:00:00+00:00",
+          "trigger": "scheduled",
+          "version": "10.0",
+          "action": "offer reading"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": false,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        }
+      ],
+      "last": "2030-01-10T05:00:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Patient isolation",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "isolated",
+    "outcome": "isolated",
+    "trace": {
+      "patient": 1
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Logout cleanup",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "stopped",
+    "outcome": "stopped",
+    "trace": {
+      "patient": 1
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Scheduler cancellation",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "cancelled task",
+    "outcome": "cancelled task",
+    "trace": {
+      "patient": 1
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Database failure",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "rolled back",
+    "outcome": "rolled back",
+    "trace": {
+      "patient": 1
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Clock reversal",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      },
+      {
+        "at": "2030-01-10T04:59:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "presented",
+    "outcome": "presented",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:00:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "presented",
+          "created": "2030-01-10T05:00:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            }
+          ],
+          "count": 1,
+          "session": "sample",
+          "presented": "2030-01-10T05:00:00+00:00",
+          "trigger": "scheduled",
+          "version": "10.0",
+          "action": "offer reading"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        }
+      ],
+      "last": "2030-01-10T05:00:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Deferral beyond close",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:25:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      },
+      {
+        "at": "2030-01-10T05:25:00+00:00",
+        "event": "REMINDER_DEFERRED",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+      },
+      {
+        "at": "2030-01-10T05:40:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "expired",
+    "outcome": "expired",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:40:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:40:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "expired",
+          "created": "2030-01-10T05:25:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:25:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T05:25:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "presented",
+              "after": "deferred",
+              "at": "2030-01-10T05:25:00+00:00",
+              "reason": "REMINDER_DEFERRED"
+            },
+            {
+              "before": "deferred",
+              "after": "expired",
+              "at": "2030-01-10T05:40:00+00:00",
+              "reason": "window closed"
+            }
+          ],
+          "count": 1,
+          "session": "sample",
+          "presented": "2030-01-10T05:25:00+00:00",
+          "trigger": "scheduled",
+          "version": "10.0",
+          "action": "offer reading",
+          "deferred_until": "2030-01-10T05:40:00+00:00",
+          "response": "REMINDER_DEFERRED",
+          "termination": "window closed"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:25:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        },
+        {
+          "event": "REMINDER_DEFERRED",
+          "at": "2030-01-10T05:25:00+00:00",
+          "details": {
+            "key": "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+            "response": "REMINDER_DEFERRED",
+            "state": "deferred"
+          }
+        },
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:40:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "scheduled": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": null,
+            "action": null
+          }
+        }
+      ],
+      "last": "2030-01-10T05:25:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Repeated event",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      },
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "presented",
+    "outcome": "presented",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:00:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "presented",
+          "created": "2030-01-10T05:00:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            }
+          ],
+          "count": 1,
+          "session": "sample",
+          "presented": "2030-01-10T05:00:00+00:00",
+          "trigger": "scheduled",
+          "version": "10.0",
+          "action": "offer reading"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        }
+      ],
+      "last": "2030-01-10T05:00:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "No eligible action",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T04:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "",
+    "outcome": "",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T04:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T04:00:00+00:00",
+      "reminders": {},
+      "seen": [],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T04:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "scheduled": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": null,
+            "action": null
+          }
+        }
+      ]
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Limited history",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": []
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": true,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "limited",
+    "actual_trigger": "limited",
+    "expected_action": "explain history",
+    "actual_action": "explain history",
+    "expected_outcome": "",
+    "outcome": "",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:00:00+00:00",
+      "reminders": {},
+      "seen": [
+        [
+          "limited",
+          "2030-01-10"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "limited",
+                "2030-01-10",
+                4,
+                "insufficient history"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "scheduled": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "limited",
+            "action": "explain history"
+          }
+        }
+      ],
+      "last": "2030-01-10T05:00:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Synthetic education",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": []
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "Synthetic text",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "education",
+    "actual_trigger": "education",
+    "expected_action": "show education",
+    "actual_action": "show education",
+    "expected_outcome": "",
+    "outcome": "",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:00:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:00:00+00:00",
+      "reminders": {},
+      "seen": [
+        [
+          "education",
+          "2030-01-10"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "education",
+                "2030-01-10",
+                5,
+                "released education"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "scheduled": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "education",
+            "action": "show education"
+          }
+        }
+      ],
+      "last": "2030-01-10T05:00:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Matched after acceptance",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      },
+      {
+        "at": "2030-01-10T05:00:00+00:00",
+        "event": "REMINDER_ACCEPTED",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+      },
+      {
+        "at": "2030-01-10T05:01:00+00:00",
+        "event": "MEASUREMENT_SAVED",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": 17,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "",
+    "actual_trigger": "",
+    "expected_action": "",
+    "actual_action": "",
+    "expected_outcome": "completed",
+    "outcome": "completed",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:01:00+00:00",
+          "MEASUREMENT_SAVED",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:01:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "completed",
+          "created": "2030-01-10T05:00:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "presented",
+              "after": "accepted",
+              "at": "2030-01-10T05:00:00+00:00",
+              "reason": "REMINDER_ACCEPTED"
+            },
+            {
+              "before": "accepted",
+              "after": "completed",
+              "at": "2030-01-10T05:01:00+00:00",
+              "reason": "matched observation"
+            }
+          ],
+          "count": 1,
+          "session": "sample",
+          "presented": "2030-01-10T05:00:00+00:00",
+          "trigger": "scheduled",
+          "version": "10.0",
+          "action": "offer reading",
+          "response": "REMINDER_ACCEPTED",
+          "measurement": 17,
+          "termination": "matched observation"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        },
+        {
+          "event": "REMINDER_ACCEPTED",
+          "at": "2030-01-10T05:00:00+00:00",
+          "details": {
+            "key": "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+            "response": "REMINDER_ACCEPTED",
+            "state": "accepted"
+          }
+        },
+        {
+          "event": "MEASUREMENT_SAVED",
+          "at": "2030-01-10T05:01:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "scheduled": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": null,
+            "action": null
+          }
+        }
+      ],
+      "last": "2030-01-10T05:00:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Exact closing instant",
+    "initial": {
+      "patient": 1,
+      "clock": "2030-01-10T05:00:00+00:00",
+      "times": [
+        "08:00"
+      ]
+    },
+    "events": [
+      {
+        "at": "2030-01-10T05:30:00+00:00",
+        "event": "CLOCK_TICK",
+        "context": {
+          "active": true,
+          "ready": true,
+          "resting": true,
+          "follow": "",
+          "limited": false,
+          "education": "",
+          "measurement": null,
+          "safety": []
+        },
+        "opportunities": [
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-10 05:00:00+00:00",
+            "close": "2030-01-10 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          },
+          {
+            "revision": "2030-01-10T04:00:00+00:00",
+            "due": "2030-01-11 05:00:00+00:00",
+            "close": "2030-01-11 05:30:00+00:00",
+            "measurement": null,
+            "current_revision": true
+          }
+        ],
+        "response": ""
+      }
+    ],
+    "expected_trigger": "scheduled",
+    "actual_trigger": "scheduled",
+    "expected_action": "offer reading",
+    "actual_action": "offer reading",
+    "expected_outcome": "presented",
+    "outcome": "presented",
+    "trace": {
+      "patient": 1,
+      "events": [
+        [
+          "sample",
+          "2030-01-10T05:30:00+00:00",
+          "CLOCK_TICK",
+          ""
+        ]
+      ],
+      "latest": "2030-01-10T05:30:00+00:00",
+      "reminders": {
+        "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00": {
+          "state": "presented",
+          "created": "2030-01-10T05:30:00+00:00",
+          "due": "2030-01-10T05:00:00+00:00",
+          "revision": "2030-01-10T04:00:00+00:00",
+          "transitions": [
+            {
+              "before": "pending",
+              "after": "due",
+              "at": "2030-01-10T05:30:00+00:00",
+              "reason": "schedule reached"
+            },
+            {
+              "before": "due",
+              "after": "presented",
+              "at": "2030-01-10T05:30:00+00:00",
+              "reason": "schedule reached"
+            }
+          ],
+          "count": 1,
+          "session": "sample",
+          "presented": "2030-01-10T05:30:00+00:00",
+          "trigger": "scheduled",
+          "version": "10.0",
+          "action": "offer reading"
+        }
+      },
+      "seen": [
+        [
+          "scheduled",
+          "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00"
+        ]
+      ],
+      "audit": [
+        {
+          "event": "CLOCK_TICK",
+          "at": "2030-01-10T05:30:00+00:00",
+          "details": {
+            "version": "10.0",
+            "safety": [],
+            "ready": true,
+            "resting": true,
+            "candidates": [
+              [
+                "scheduled",
+                "2030-01-10T04:00:00+00:00/2030-01-10T05:00:00+00:00",
+                1,
+                "schedule reached"
+              ]
+            ],
+            "excluded": {
+              "deferred": "no eligible evidence",
+              "follow_up": "no eligible evidence",
+              "closed": "no eligible evidence",
+              "limited": "no eligible evidence",
+              "education": "no eligible evidence"
+            },
+            "measurement": null,
+            "selected": "scheduled",
+            "action": "offer reading"
+          }
+        }
+      ],
+      "last": "2030-01-10T05:30:00+00:00",
+      "counts": {
+        "sample": 1
+      }
+    },
+    "passed": true
+  }
+]

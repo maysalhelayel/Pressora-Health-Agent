@@ -1,0 +1,591 @@
+[
+  {
+    "scenario": "Empty history",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Bounded newest page",
+    "expected": [
+      20,
+      true
+    ],
+    "actual": [
+      20,
+      true
+    ],
+    "passed": true
+  },
+  {
+    "scenario": "Second page disjoint",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Oldest first",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Custom inclusive date",
+    "expected": [
+      43
+    ],
+    "actual": [
+      43
+    ],
+    "passed": true
+  },
+  {
+    "scenario": "Seven local dates",
+    "expected": 7,
+    "actual": 7,
+    "passed": true
+  },
+  {
+    "scenario": "Invalid calendar input",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Historical detail",
+    "expected": [
+      118,
+      80,
+      75
+    ],
+    "actual": [
+      118,
+      80,
+      75
+    ],
+    "passed": true
+  },
+  {
+    "scenario": "Original evidence",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Foreign detail",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Foreign correction",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Foreign exclusion",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Foreign deletion blocked",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "New target",
+    "expected": 130,
+    "actual": 130,
+    "passed": true
+  },
+  {
+    "scenario": "Saved target unchanged",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Unconfirmed correction",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Inconsistent correction",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Refresh failure",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Revision rolled back",
+    "expected": 0,
+    "actual": 0,
+    "passed": true
+  },
+  {
+    "scenario": "Recalculated pattern count",
+    "expected": 44,
+    "actual": 44,
+    "passed": true
+  },
+  {
+    "scenario": "Systolic correction",
+    "expected": [
+      119,
+      80,
+      75
+    ],
+    "actual": [
+      119,
+      80,
+      75
+    ],
+    "passed": true
+  },
+  {
+    "scenario": "Reused original bounds",
+    "expected": "WITHIN_TARGET",
+    "actual": "WITHIN_TARGET",
+    "passed": true
+  },
+  {
+    "scenario": "Stale revision",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Heart rate correction",
+    "expected": [
+      119,
+      80,
+      81
+    ],
+    "actual": [
+      119,
+      80,
+      81
+    ],
+    "passed": true
+  },
+  {
+    "scenario": "Revision chain",
+    "expected": [
+      0,
+      1
+    ],
+    "actual": [
+      0,
+      1
+    ],
+    "passed": true
+  },
+  {
+    "scenario": "Only one current event",
+    "expected": [
+      81
+    ],
+    "actual": [
+      81
+    ],
+    "passed": true
+  },
+  {
+    "scenario": "Original trace retained and stale",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Original values retained",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Excluded from baseline",
+    "expected": 43,
+    "actual": 43,
+    "passed": true
+  },
+  {
+    "scenario": "Still counts for attendance",
+    "expected": 44,
+    "actual": 44,
+    "passed": true
+  },
+  {
+    "scenario": "Old anomaly evidence stale",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Filtered forest training",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Frozen report",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Regenerated report",
+    "expected": 43,
+    "actual": 43,
+    "passed": true
+  },
+  {
+    "scenario": "Non-event removes attendance",
+    "expected": 43,
+    "actual": 43,
+    "passed": true
+  },
+  {
+    "scenario": "Restore latest correction",
+    "expected": 44,
+    "actual": 44,
+    "passed": true
+  },
+  {
+    "scenario": "Age update",
+    "expected": 42,
+    "actual": 42,
+    "passed": true
+  },
+  {
+    "scenario": "Condition update",
+    "expected": "Example condition",
+    "actual": "Example condition",
+    "passed": true
+  },
+  {
+    "scenario": "Medication update",
+    "expected": "Example medication",
+    "actual": "Example medication",
+    "passed": true
+  },
+  {
+    "scenario": "Due before change",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Add slot",
+    "expected": 2,
+    "actual": 2,
+    "passed": true
+  },
+  {
+    "scenario": "Obsolete prompt cancelled",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Edit and disable",
+    "expected": 1,
+    "actual": 1,
+    "passed": true
+  },
+  {
+    "scenario": "Remove all",
+    "expected": 0,
+    "actual": 0,
+    "passed": true
+  },
+  {
+    "scenario": "Prior schedule retained",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "No automatic invitation",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Reminder preference",
+    "expected": false,
+    "actual": false,
+    "passed": true
+  },
+  {
+    "scenario": "Other patient defaults",
+    "expected": [
+      true,
+      true
+    ],
+    "actual": [
+      true,
+      true
+    ],
+    "passed": true
+  },
+  {
+    "scenario": "Dark theme restored",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Larger type restored",
+    "expected": 1.25,
+    "actual": 1.25,
+    "passed": true
+  },
+  {
+    "scenario": "Reduced motion restored",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Restart preferences",
+    "expected": [
+      false,
+      false
+    ],
+    "actual": [
+      false,
+      false
+    ],
+    "passed": true
+  },
+  {
+    "scenario": "Wrong current password",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Password mismatch",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Prior password rejected",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "New password accepted",
+    "expected": 1,
+    "actual": 1,
+    "passed": true
+  },
+  {
+    "scenario": "Cancel deletion",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Reauthenticate deletion",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Injected deletion failure",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Rollback retains revisions",
+    "expected": 5,
+    "actual": 5,
+    "passed": true
+  },
+  {
+    "scenario": "No owned dependencies",
+    "expected": 0,
+    "actual": 0,
+    "passed": true
+  },
+  {
+    "scenario": "Deleted login",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Deletion isolation",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Identity not recycled",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "scenario": "Mobile history",
+    "expected": "Browser capture at width 320",
+    "actual": "320 x 680",
+    "passed": true,
+    "evidence": "screenshots/history_320.png"
+  },
+  {
+    "scenario": "Small phone",
+    "expected": "Browser capture at width 360",
+    "actual": "360 x 760",
+    "passed": true,
+    "evidence": "screenshots/history_360.png"
+  },
+  {
+    "scenario": "History",
+    "expected": "Browser capture at width 390",
+    "actual": "390 x 844",
+    "passed": true,
+    "evidence": "screenshots/history.png"
+  },
+  {
+    "scenario": "Wide phone",
+    "expected": "Browser capture at width 430",
+    "actual": "430 x 900",
+    "passed": true,
+    "evidence": "screenshots/history_430.png"
+  },
+  {
+    "scenario": "Tablet",
+    "expected": "Browser capture at width 768",
+    "actual": "768 x 1024",
+    "passed": true,
+    "evidence": "screenshots/history_768.png"
+  },
+  {
+    "scenario": "Landscape",
+    "expected": "Browser capture at width 1024",
+    "actual": "1024 x 768",
+    "passed": true,
+    "evidence": "screenshots/history_1024.png"
+  },
+  {
+    "scenario": "Desktop",
+    "expected": "Browser capture at width 1440",
+    "actual": "1440 x 900",
+    "passed": true,
+    "evidence": "screenshots/history_1440.png"
+  },
+  {
+    "scenario": "Dark mode",
+    "expected": "Browser capture at width 320",
+    "actual": "320 x 680",
+    "passed": true,
+    "evidence": "screenshots/dark_history.png"
+  },
+  {
+    "scenario": "125% type",
+    "expected": "Browser capture at width 320",
+    "actual": "320 x 680",
+    "passed": true,
+    "evidence": "screenshots/large_settings.png"
+  },
+  {
+    "scenario": "200% type",
+    "expected": "Browser capture at width 320",
+    "actual": "320 x 680",
+    "passed": true,
+    "evidence": "screenshots/double_settings.png"
+  },
+  {
+    "scenario": "First tab focus",
+    "expected": "Browser capture at width 390",
+    "actual": "390 x 844",
+    "passed": true,
+    "evidence": "screenshots/keyboard_0.png"
+  },
+  {
+    "scenario": "Second tab focus",
+    "expected": "Browser capture at width 390",
+    "actual": "390 x 844",
+    "passed": true,
+    "evidence": "screenshots/keyboard_1.png"
+  },
+  {
+    "scenario": "Pagination with 30 readings",
+    "expected": [
+      20,
+      10
+    ],
+    "actual": [
+      20,
+      10
+    ],
+    "passed": true,
+    "first_ms": 6.653
+  },
+  {
+    "scenario": "Pagination with 100 readings",
+    "expected": [
+      20,
+      20
+    ],
+    "actual": [
+      20,
+      20
+    ],
+    "passed": true,
+    "first_ms": 6.375
+  },
+  {
+    "scenario": "Pagination with 1000 readings",
+    "expected": [
+      20,
+      20
+    ],
+    "actual": [
+      20,
+      20
+    ],
+    "passed": true,
+    "first_ms": 10.573
+  },
+  {
+    "scenario": "Pagination with 5000 readings",
+    "expected": [
+      20,
+      20
+    ],
+    "actual": [
+      20,
+      20
+    ],
+    "passed": true,
+    "first_ms": 6.704
+  },
+  {
+    "scenario": "Pagination with 10000 readings",
+    "expected": [
+      20,
+      20
+    ],
+    "actual": [
+      20,
+      20
+    ],
+    "passed": true,
+    "first_ms": 11.159
+  }
+]

@@ -1,0 +1,345 @@
+[
+  {
+    "id": 1,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\login.png",
+    "expected": "Show username and password",
+    "observed": "Sign-in form, password reveal and account creation link visible (390 x 844)"
+  },
+  {
+    "id": 2,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\dark_login.png",
+    "expected": "Use dark palette at login",
+    "observed": "Dark card and legible fields (390 x 844)"
+  },
+  {
+    "id": 3,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\registration.png",
+    "expected": "Keep registration within the sign-in flow",
+    "observed": "Registration screen rendered before login (390 x 844)"
+  },
+  {
+    "id": 4,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\profile.png",
+    "expected": "Show existing profile fields",
+    "observed": "Age, sex, medication and target fields rendered (390 x 844)"
+  },
+  {
+    "id": 5,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\keypad.png",
+    "expected": "Prompt for first pressure",
+    "observed": "Greeting pose, 3-column keypad and step 1 of 3 (390 x 844)"
+  },
+  {
+    "id": 6,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\entry_320.png",
+    "expected": "Fit navigation at 320 px",
+    "observed": "All five destinations visible, lower keypad requires scrolling (320 x 680)"
+  },
+  {
+    "id": 7,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\entry_320_bottom.png",
+    "expected": "Reach lower actions on small screen",
+    "observed": "Zero, delete and Continue visible after scroll (320 x 680)"
+  },
+  {
+    "id": 8,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\entry_360.png",
+    "expected": "Support narrow portrait",
+    "observed": "Greeting wraps, fixed footer and vertical scroll (360 x 760)"
+  },
+  {
+    "id": 9,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\entry_430.png",
+    "expected": "Support wider phone",
+    "observed": "Portrait entry captured (430 x 900)"
+  },
+  {
+    "id": 10,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\entry_768.png",
+    "expected": "Avoid narrow two-column layout",
+    "observed": "Single-column entry captured (768 x 1024)"
+  },
+  {
+    "id": 11,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\entry_1024.png",
+    "expected": "Split desktop workspace",
+    "observed": "Two-column entry captured (1024 x 768)"
+  },
+  {
+    "id": 12,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\entry_1440.png",
+    "expected": "Constrain wide content",
+    "observed": "Desktop screen captured (1440 x 900)"
+  },
+  {
+    "id": 13,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\entry_844.png",
+    "expected": "Adapt to short landscape",
+    "observed": "Compact robot with scrollable keypad and fixed navigation (844 x 390)"
+  },
+  {
+    "id": 14,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\correction.png",
+    "expected": "Reject 25/88 and preserve the input",
+    "observed": "Amber correction pose with 88 retained and Back available (390 x 844)"
+  },
+  {
+    "id": 15,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\analysis_frame.png",
+    "expected": "Use processing state for real work",
+    "observed": "Violet pose and checking message during submission (390 x 844)"
+  },
+  {
+    "id": 16,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\saved.png",
+    "expected": "Stay on the saved screen",
+    "observed": "Result pose, saved message and My Reading visible (390 x 844)"
+  },
+  {
+    "id": 17,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\question.png",
+    "expected": "Make interaction optional",
+    "observed": "Structured answers, skip and finish actions visible (390 x 844)"
+  },
+  {
+    "id": 18,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\branch.png",
+    "expected": "Ask an eligible follow-up",
+    "observed": "Second question appeared after No (390 x 844)"
+  },
+  {
+    "id": 19,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\reminder.png",
+    "expected": "Offer a scheduled reading",
+    "observed": "In-app reminder rendered before entry (390 x 844)"
+  },
+  {
+    "id": 20,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\results.png",
+    "expected": "Separate target status from saving",
+    "observed": "Gauges display target comparisons under a saved message (390 x 844)"
+  },
+  {
+    "id": 21,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\evidence.png",
+    "expected": "Avoid fabricated pulse target",
+    "observed": "No target set and no pulse arc (390 x 844)"
+  },
+  {
+    "id": 22,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\statistical.png",
+    "expected": "Keep statistical difference informational",
+    "observed": "Informative pose, no automatic check-in or emergency styling (390 x 844)"
+  },
+  {
+    "id": 23,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\trends.png",
+    "expected": "Handle sparse data",
+    "observed": "Single point and insufficient-history message (390 x 844)"
+  },
+  {
+    "id": 24,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\series.png",
+    "expected": "Plot prior history",
+    "observed": "67 records with units, dates and list disclosure (390 x 844)"
+  },
+  {
+    "id": 25,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\options.png",
+    "expected": "Make report sharing optional",
+    "observed": "Five unchecked privacy controls (390 x 844)"
+  },
+  {
+    "id": 26,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\preview.png",
+    "expected": "Show a professional preview",
+    "observed": "Doctor summary with period and data limitations (390 x 844)"
+  },
+  {
+    "id": 27,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\export.png",
+    "expected": "Provide export controls",
+    "observed": "Lower preview captured after scrolling (390 x 844)"
+  },
+  {
+    "id": 28,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\dark_keypad.png",
+    "expected": "Support dark measurement entry",
+    "observed": "Contrasting circular keys and progress (390 x 844)"
+  },
+  {
+    "id": 29,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\double_chart.png",
+    "expected": "Retain axes with doubled text",
+    "observed": "Units and endpoint labels visible with scrolling (320 x 680)"
+  },
+  {
+    "id": 30,
+    "method": "Flet browser capture with controller-driven interaction",
+    "evidence": "docs\\phase13\\screenshots\\expressions.png",
+    "expected": "Display every mapped state",
+    "observed": "Eleven native companion poses rendered in an isolated gallery (1024 x 768)"
+  },
+  {
+    "id": 31,
+    "method": "Sampled browser frames",
+    "evidence": "docs/phase13/motion/idle.png",
+    "expected": "Idle motion varies",
+    "observed": "34 captures, 27 encoded frames"
+  },
+  {
+    "id": 32,
+    "method": "Sampled browser frames",
+    "evidence": "docs/phase13/motion/reduced.png",
+    "expected": "Decorative motion stops",
+    "observed": "10 captures, 1 encoded frames"
+  },
+  {
+    "id": 33,
+    "method": "Sampled browser frames",
+    "evidence": "docs/phase13/motion/greeting.png",
+    "expected": "Greeting transition renders",
+    "observed": "14 captures, 13 encoded frames"
+  },
+  {
+    "id": 34,
+    "method": "Sampled browser frames",
+    "evidence": "docs/phase13/motion/navigation.png",
+    "expected": "Navigation transitions render",
+    "observed": "14 captures, 5 encoded frames"
+  },
+  {
+    "id": 35,
+    "method": "Sampled browser frames",
+    "evidence": "docs/phase13/motion/step.png",
+    "expected": "Stage changes render",
+    "observed": "10 captures, 10 encoded frames"
+  },
+  {
+    "id": 36,
+    "method": "Sampled browser frames",
+    "evidence": "docs/phase13/motion/saving.png",
+    "expected": "Submission transitions render",
+    "observed": "16 captures, 5 encoded frames"
+  },
+  {
+    "id": 37,
+    "method": "Sampled browser frames",
+    "evidence": "docs/phase13/motion/dialogue.png",
+    "expected": "Dialogue opens after acceptance",
+    "observed": "10 captures, 7 encoded frames"
+  },
+  {
+    "id": 38,
+    "method": "Automated regression",
+    "evidence": "tests\\test_final_interface.py::test_racing_submission_and_logout",
+    "expected": "Single save during a race",
+    "observed": "One worker entered and logout prevented late presentation"
+  },
+  {
+    "id": 39,
+    "method": "Automated regression",
+    "evidence": "tests\\test_final_interface.py::test_navigation_during_analysis",
+    "expected": "Newer navigation wins",
+    "observed": "Profile remained visible when analysis returned"
+  },
+  {
+    "id": 40,
+    "method": "Automated regression",
+    "evidence": "tests\\test_final_interface.py::test_cancel_export_keeps_preview",
+    "expected": "Recover from canceled file selection",
+    "observed": "Preview and export action retained"
+  },
+  {
+    "id": 41,
+    "method": "Automated regression",
+    "evidence": "tests\\test_final_interface.py::test_pause_resume_and_disposal",
+    "expected": "Keep one animation task",
+    "observed": "Resume created one replacement and disposal stopped further scheduling"
+  },
+  {
+    "id": 42,
+    "method": "Automated regression",
+    "evidence": "tests\\test_final_interface.py::test_priority_and_combined_flag",
+    "expected": "Keep compatible findings and priority",
+    "observed": "Within and flag facts retained, urgent fixture selected serious"
+  },
+  {
+    "id": 43,
+    "method": "Automated regression",
+    "evidence": "tests\\test_final_interface.py::test_offer_and_proactive_boundaries",
+    "expected": "Block standalone anomaly invitation",
+    "observed": "Flag-only suppressed, independent deviation retained"
+  },
+  {
+    "id": 44,
+    "method": "Automated regression",
+    "evidence": "tests\\test_companion.py::test_feedback_while_saving_and_after_error",
+    "expected": "Allow retry after failure",
+    "observed": "Preserved values and retry reached saved review"
+  },
+  {
+    "id": 45,
+    "method": "Automated regression",
+    "evidence": "tests\\test_companion.py::test_follow_up_selector_honors_decline",
+    "expected": "Respect refusal",
+    "observed": "Follow-up selector respected decline"
+  },
+  {
+    "id": 46,
+    "method": "Automated regression",
+    "evidence": "tests\\test_proactive.py::test_persistent_deferral_and_stale_response",
+    "expected": "Preserve reminder delay",
+    "observed": "Deferred occurrence persisted and stale input rejected"
+  },
+  {
+    "id": 47,
+    "method": "Automated regression",
+    "evidence": "tests\\test_companion.py::test_report_navigation_consent_and_export",
+    "expected": "Save desktop PDF with consent controls",
+    "observed": "Simulated picker callback produced PDF and rejected overwrite"
+  },
+  {
+    "id": 48,
+    "method": "Automated regression",
+    "evidence": "tests\\test_companion.py::test_saved_pose_is_held_until_new_reading",
+    "expected": "Prevent reversion to greeting",
+    "observed": "Held pose remained through resize and navigation"
+  },
+  {
+    "id": 49,
+    "method": "Automated regression",
+    "evidence": "tests\\test_companion.py::test_reminder_waits_for_unfinished_input",
+    "expected": "Avoid interrupting entry",
+    "observed": "Reminder waited for interaction boundary"
+  }
+]

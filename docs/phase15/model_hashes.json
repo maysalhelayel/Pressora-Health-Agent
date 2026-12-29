@@ -1,0 +1,10 @@
+{
+  "final_ecg_model.keras": {
+    "original": "99f152099a66aabdbeb36370def4c8c31f478f5ee1b2a188b1c9939ee89da334",
+    "deployed": "99f152099a66aabdbeb36370def4c8c31f478f5ee1b2a188b1c9939ee89da334"
+  },
+  "model_metadata.json": {
+    "original": "3561d2a6ac146a11179f7bb59043b72f14da0eaf866e76971bd5db330039eb51",
+    "deployed": "3561d2a6ac146a11179f7bb59043b72f14da0eaf866e76971bd5db330039eb51"
+  }
+}

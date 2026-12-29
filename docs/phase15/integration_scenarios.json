@@ -1,0 +1,296 @@
+[
+  {
+    "scenario": "Profile navigation",
+    "expected": "ECG accessible without changing five destinations",
+    "observed": "ECG images and Settings both visible",
+    "evidence": "screenshots/navigation.png",
+    "passed": true
+  },
+  {
+    "scenario": "Open ECG",
+    "expected": "Show empty state and limitations",
+    "observed": "Select Image and research limits rendered",
+    "evidence": "screenshots/upload.png",
+    "passed": true
+  },
+  {
+    "scenario": "Browser PNG",
+    "expected": "Accept synthetic image on loopback",
+    "observed": "Real Chrome picker populated preview via HTTP PUT",
+    "evidence": "screenshots/preview.png",
+    "passed": true
+  },
+  {
+    "scenario": "Cancel selection",
+    "expected": "Preserve previous selection",
+    "observed": "Previous filename unchanged",
+    "evidence": "test_select_cancel_replace_remove",
+    "passed": true
+  },
+  {
+    "scenario": "Replace image",
+    "expected": "Preview tracks new selection",
+    "observed": "a.png replaced by b.png",
+    "evidence": "test_select_cancel_replace_remove",
+    "passed": true
+  },
+  {
+    "scenario": "Remove image",
+    "expected": "Clear selection without creating copies",
+    "observed": "No selection, two original files only",
+    "evidence": "test_select_cancel_replace_remove",
+    "passed": true
+  },
+  {
+    "scenario": "Normal case",
+    "expected": "Match T051 reference",
+    "observed": "Normal, score within 1e-5",
+    "evidence": "screenshots/normal.png",
+    "passed": true
+  },
+  {
+    "scenario": "Abnormal case",
+    "expected": "Match T001 reference",
+    "observed": "Abnormal, score within 1e-5",
+    "evidence": "screenshots/abnormal.png",
+    "passed": true
+  },
+  {
+    "scenario": "Near boundary",
+    "expected": "Match T044",
+    "observed": "Abnormal, score 0.51609176",
+    "evidence": "prediction_parity.json",
+    "passed": true
+  },
+  {
+    "scenario": "Threshold tie",
+    "expected": "Normal at 0.5",
+    "observed": "Index 0 and Normal",
+    "evidence": "test_threshold",
+    "passed": true
+  },
+  {
+    "scenario": "Above threshold",
+    "expected": "Abnormal at 0.500001",
+    "observed": "Index 1 and Abnormal",
+    "evidence": "test_threshold",
+    "passed": true
+  },
+  {
+    "scenario": "Corrupted file",
+    "expected": "Reject and allow retry",
+    "observed": "Error shown and valid replacement accepted",
+    "evidence": "screenshots/error.png",
+    "passed": true
+  },
+  {
+    "scenario": "Wrong extension",
+    "expected": "Reject disguised JPEG",
+    "observed": "ValueError",
+    "evidence": "test_invalid_image",
+    "passed": true
+  },
+  {
+    "scenario": "Unsupported format",
+    "expected": "Reject GIF",
+    "observed": "ValueError",
+    "evidence": "test_invalid_image",
+    "passed": true
+  },
+  {
+    "scenario": "Large file",
+    "expected": "Reject over 8 MiB",
+    "observed": "ValueError before decoding",
+    "evidence": "test_invalid_image",
+    "passed": true
+  },
+  {
+    "scenario": "Excess width",
+    "expected": "Reject 8193 pixels",
+    "observed": "ValueError",
+    "evidence": "test_invalid_image",
+    "passed": true
+  },
+  {
+    "scenario": "Empty image",
+    "expected": "Reject zero bytes",
+    "observed": "ValueError",
+    "evidence": "test_invalid_image",
+    "passed": true
+  },
+  {
+    "scenario": "Non-ECG limitation",
+    "expected": "Warn without asserting ECG authenticity",
+    "observed": "Synthetic grid accepted and warning displayed",
+    "evidence": "screenshots/disclaimer.png",
+    "passed": true
+  },
+  {
+    "scenario": "Absent model",
+    "expected": "Fail before loading",
+    "observed": "FileNotFoundError",
+    "evidence": "test_asset_validation",
+    "passed": true
+  },
+  {
+    "scenario": "Wrong metadata",
+    "expected": "Reject altered JSON",
+    "observed": "Metadata integrity error",
+    "evidence": "test_asset_validation",
+    "passed": true
+  },
+  {
+    "scenario": "Corrupted archive",
+    "expected": "Reject changed bytes",
+    "observed": "Model integrity error",
+    "evidence": "test_asset_validation",
+    "passed": true
+  },
+  {
+    "scenario": "Incompatible signature",
+    "expected": "Reject changed input or output shape",
+    "observed": "Both rejected",
+    "evidence": "test_invalid_signature",
+    "passed": true
+  },
+  {
+    "scenario": "Initialization failure",
+    "expected": "Missing interpreter does not yield a result",
+    "observed": "OSError caught at service boundary",
+    "evidence": "test_initialization_failure",
+    "passed": true
+  },
+  {
+    "scenario": "Invalid scores",
+    "expected": "Reject nonfinite, nonnumeric and out of range",
+    "observed": "All eight invalid cases rejected",
+    "evidence": "test_invalid_output",
+    "passed": true
+  },
+  {
+    "scenario": "Inference failure",
+    "expected": "Allow retry",
+    "observed": "Error and selection retained",
+    "evidence": "test_retry_duplicate_and_cancel",
+    "passed": true
+  },
+  {
+    "scenario": "Repeated inference",
+    "expected": "Same output, cached model",
+    "observed": "Equal scores and zero second load time",
+    "evidence": "test_real_inference_and_agent_isolation",
+    "passed": true
+  },
+  {
+    "scenario": "Duplicate click",
+    "expected": "Schedule once",
+    "observed": "One scheduled task",
+    "evidence": "test_retry_duplicate_and_cancel",
+    "passed": true
+  },
+  {
+    "scenario": "Processing",
+    "expected": "Show activity without percentages",
+    "observed": "Indeterminate bar and Cancel visible",
+    "evidence": "screenshots/processing.png",
+    "passed": true
+  },
+  {
+    "scenario": "Cancel inference",
+    "expected": "Ignore late result",
+    "observed": "No result or selection",
+    "evidence": "test_retry_duplicate_and_cancel",
+    "passed": true
+  },
+  {
+    "scenario": "Rapid navigation",
+    "expected": "Clear pending view",
+    "observed": "Profile transition discarded late completion",
+    "evidence": "test_discard_late_result",
+    "passed": true
+  },
+  {
+    "scenario": "Logout",
+    "expected": "Clear preview and ignore late completion",
+    "observed": "Old screen closed and picker removed",
+    "evidence": "test_discard_late_result",
+    "passed": true
+  },
+  {
+    "scenario": "Account switching",
+    "expected": "New user receives no prior state",
+    "observed": "New selection empty",
+    "evidence": "test_discard_late_result",
+    "passed": true
+  },
+  {
+    "scenario": "Light mode",
+    "expected": "Readable neutral classification",
+    "observed": "Normal card visible",
+    "evidence": "screenshots/normal.png",
+    "passed": true
+  },
+  {
+    "scenario": "Dark small viewport",
+    "expected": "Wrap result and controls",
+    "observed": "320 px result and button visible",
+    "evidence": "screenshots/abnormal.png",
+    "passed": true
+  },
+  {
+    "scenario": "Increased text",
+    "expected": "Scrollable at double size",
+    "observed": "Result readable in scrolling body",
+    "evidence": "screenshots/double.png",
+    "passed": true
+  },
+  {
+    "scenario": "Reduced motion",
+    "expected": "Retain result and accessibility controls",
+    "observed": "Reduced setting enabled during dark captures",
+    "evidence": "screenshots/large.png",
+    "passed": true
+  },
+  {
+    "scenario": "Desktop",
+    "expected": "Use constrained layout",
+    "observed": "1280 px capture",
+    "evidence": "screenshots/desktop.png",
+    "passed": true
+  },
+  {
+    "scenario": "Agent isolation",
+    "expected": "No agent changes after success or failure",
+    "observed": "Database, memory, report and robot equal",
+    "evidence": "test_real_inference_and_agent_isolation",
+    "passed": true
+  },
+  {
+    "scenario": "Training parity",
+    "expected": "54 equal tensors and exact predictions",
+    "observed": "54 of 54 equal inputs and matching classes",
+    "evidence": "prediction_parity.json",
+    "passed": true
+  },
+  {
+    "scenario": "One-use destination",
+    "expected": "Reject reuse, foreign origin and oversized body",
+    "observed": "404, 403 and 413 respectively",
+    "evidence": "test_local_upload_limits",
+    "passed": true
+  },
+  {
+    "scenario": "Lazy startup",
+    "expected": "Leave inference stack unloaded",
+    "observed": "Application imported without TensorFlow, Keras or classifier",
+    "evidence": "test_startup_is_lazy",
+    "passed": true
+  },
+  {
+    "scenario": "PNG preprocessing",
+    "expected": "One normalization and RGB batch",
+    "observed": "L, RGB and RGBA produced expected float32 tensors",
+    "evidence": "test_worker_preprocessing_contract",
+    "passed": true
+  }
+]

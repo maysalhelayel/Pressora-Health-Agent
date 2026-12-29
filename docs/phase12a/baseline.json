@@ -1,0 +1,542 @@
+{
+  "confusion_matrix": [
+    [
+      5,
+      15
+    ],
+    [
+      0,
+      20
+    ]
+  ],
+  "false_positives": 15,
+  "false_negatives": 0,
+  "precision": 0.5714285714285714,
+  "recall": 1.0,
+  "f1": 0.7272727272727273,
+  "trials": [
+    {
+      "group": "same generator",
+      "query": [
+        124,
+        76,
+        71
+      ],
+      "expected": false,
+      "flagged": true,
+      "score": 0.5500535984622962,
+      "decision": -0.05005359846229618
+    },
+    {
+      "group": "same generator",
+      "query": [
+        121,
+        78,
+        69
+      ],
+      "expected": false,
+      "flagged": true,
+      "score": 0.5146892906869527,
+      "decision": -0.014689290686952683
+    },
+    {
+      "group": "same generator",
+      "query": [
+        123,
+        80,
+        75
+      ],
+      "expected": false,
+      "flagged": true,
+      "score": 0.6025167477961897,
+      "decision": -0.10251674779618969
+    },
+    {
+      "group": "same generator",
+      "query": [
+        114,
+        77,
+        73
+      ],
+      "expected": false,
+      "flagged": false,
+      "score": 0.4771606076981905,
+      "decision": 0.02283939230180948
+    },
+    {
+      "group": "same generator",
+      "query": [
+        116,
+        72,
+        67
+      ],
+      "expected": false,
+      "flagged": true,
+      "score": 0.6022003678774819,
+      "decision": -0.10220036787748188
+    },
+    {
+      "group": "same generator",
+      "query": [
+        118,
+        77,
+        73
+      ],
+      "expected": false,
+      "flagged": false,
+      "score": 0.4667356435954675,
+      "decision": 0.033264356404532514
+    },
+    {
+      "group": "same generator",
+      "query": [
+        120,
+        73,
+        77
+      ],
+      "expected": false,
+      "flagged": true,
+      "score": 0.5469750984851793,
+      "decision": -0.046975098485179334
+    },
+    {
+      "group": "same generator",
+      "query": [
+        118,
+        72,
+        72
+      ],
+      "expected": false,
+      "flagged": true,
+      "score": 0.5490900108024295,
+      "decision": -0.04909001080242947
+    },
+    {
+      "group": "same generator",
+      "query": [
+        117,
+        72,
+        74
+      ],
+      "expected": false,
+      "flagged": true,
+      "score": 0.5552579071013285,
+      "decision": -0.055257907101328496
+    },
+    {
+      "group": "same generator",
+      "query": [
+        115,
+        73,
+        67
+      ],
+      "expected": false,
+      "flagged": true,
+      "score": 0.5573098380018116,
+      "decision": -0.05730983800181155
+    },
+    {
+      "group": "same generator",
+      "query": [
+        121,
+        73,
+        74
+      ],
+      "expected": false,
+      "flagged": false,
+      "score": 0.47274689015336124,
+      "decision": 0.027253109846638757
+    },
+    {
+      "group": "same generator",
+      "query": [
+        120,
+        78,
+        69
+      ],
+      "expected": false,
+      "flagged": true,
+      "score": 0.5200039426278875,
+      "decision": -0.020003942627887517
+    },
+    {
+      "group": "same generator",
+      "query": [
+        119,
+        80,
+        76
+      ],
+      "expected": false,
+      "flagged": true,
+      "score": 0.5894691687405655,
+      "decision": -0.08946916874056554
+    },
+    {
+      "group": "same generator",
+      "query": [
+        120,
+        72,
+        67
+      ],
+      "expected": false,
+      "flagged": true,
+      "score": 0.5679548025230157,
+      "decision": -0.06795480252301567
+    },
+    {
+      "group": "same generator",
+      "query": [
+        121,
+        78,
+        73
+      ],
+      "expected": false,
+      "flagged": false,
+      "score": 0.4703672846021574,
+      "decision": 0.029632715397842624
+    },
+    {
+      "group": "same generator",
+      "query": [
+        120,
+        73,
+        69
+      ],
+      "expected": false,
+      "flagged": false,
+      "score": 0.49702883250033475,
+      "decision": 0.0029711674996652504
+    },
+    {
+      "group": "same generator",
+      "query": [
+        123,
+        76,
+        67
+      ],
+      "expected": false,
+      "flagged": true,
+      "score": 0.5823706468053262,
+      "decision": -0.08237064680532624
+    },
+    {
+      "group": "same generator",
+      "query": [
+        122,
+        78,
+        76
+      ],
+      "expected": false,
+      "flagged": true,
+      "score": 0.5146325469296164,
+      "decision": -0.014632546929616352
+    },
+    {
+      "group": "same generator",
+      "query": [
+        117,
+        74,
+        77
+      ],
+      "expected": false,
+      "flagged": true,
+      "score": 0.5164928793972546,
+      "decision": -0.016492879397254634
+    },
+    {
+      "group": "same generator",
+      "query": [
+        116,
+        73,
+        72
+      ],
+      "expected": false,
+      "flagged": true,
+      "score": 0.5104857974774547,
+      "decision": -0.010485797477454706
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        136,
+        72,
+        70
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.5750992018133317,
+      "decision": -0.07509920181333174
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        114,
+        96,
+        71
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.5843667981393437,
+      "decision": -0.08436679813934367
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        121,
+        80,
+        88
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.5985231503765694,
+      "decision": -0.09852315037656945
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        135,
+        72,
+        72
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.5516031521412296,
+      "decision": -0.05160315214122957
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        123,
+        90,
+        77
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.6310538123978776,
+      "decision": -0.1310538123978776
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        115,
+        77,
+        94
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.5150937664785662,
+      "decision": -0.015093766478566195
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        138,
+        79,
+        77
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.6253376849609275,
+      "decision": -0.12533768496092745
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        112,
+        97,
+        76
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.6312797908829277,
+      "decision": -0.13127979088292774
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        121,
+        72,
+        87
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.5692016926492719,
+      "decision": -0.0692016926492719
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        138,
+        73,
+        67
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.588412302451706,
+      "decision": -0.08841230245170595
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        122,
+        92,
+        71
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.6020044401214912,
+      "decision": -0.10200444012149124
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        121,
+        73,
+        90
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.5347633861576233,
+      "decision": -0.03476338615762331
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        136,
+        76,
+        72
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.5344877836288168,
+      "decision": -0.03448778362881677
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        118,
+        93,
+        76
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.5810085476606338,
+      "decision": -0.08100854766063381
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        113,
+        78,
+        91
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.5571988296378158,
+      "decision": -0.05719882963781575
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        142,
+        73,
+        74
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.5114400171970386,
+      "decision": -0.011440017197038577
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        124,
+        90,
+        69
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.6639423647082364,
+      "decision": -0.16394236470823642
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        120,
+        78,
+        90
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.5418684526070782,
+      "decision": -0.041868452607078166
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        131,
+        73,
+        76
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.544640649175845,
+      "decision": -0.04464064917584498
+    },
+    {
+      "group": "injected shift",
+      "query": [
+        119,
+        92,
+        70
+      ],
+      "expected": true,
+      "flagged": true,
+      "score": 0.5933887489767609,
+      "decision": -0.09338874897676086
+    }
+  ],
+  "seconds": 10.204148499993607,
+  "version": "6.0",
+  "config": {
+    "features": [
+      "systolic_mmHg",
+      "diastolic_mmHg",
+      "heart_rate_bpm"
+    ],
+    "minimum": 30,
+    "trees": 100,
+    "seed": 42,
+    "max_samples": "auto",
+    "contamination": "auto",
+    "max_features": 1.0,
+    "bootstrap": false,
+    "n_jobs": 1,
+    "sklearn": "1.6.1"
+  },
+  "metrics": {
+    "tn": 5,
+    "fp": 15,
+    "fn": 0,
+    "tp": 20,
+    "accuracy": 0.625,
+    "precision": 0.5714285714285714,
+    "recall": 1.0,
+    "specificity": 0.25,
+    "fpr": 0.75,
+    "fnr": 0.0,
+    "f1": 0.7272727272727273,
+    "balanced": 0.625,
+    "roc_auc": 0.7424999999999999,
+    "pr_auc": 0.739394150916422
+  },
+  "environment": {
+    "python": "3.12.2",
+    "numpy": "2.2.6",
+    "sklearn": "1.6.1",
+    "system": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel"
+  },
+  "training_seed": 605,
+  "probe_seed": 1212
+}

@@ -1,0 +1,4 @@
+﻿# Separate Python 3.12 interpreter only
+tensorflow==2.19.1
+keras==3.10.0
+numpy==1.26.4

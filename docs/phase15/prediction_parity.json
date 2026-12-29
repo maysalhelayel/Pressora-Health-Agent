@@ -1,0 +1,568 @@
+{
+  "tensor_equality": 54,
+  "tolerance": 1e-05,
+  "agreements": 54,
+  "confusion": [
+    [
+      9,
+      6
+    ],
+    [
+      2,
+      37
+    ]
+  ],
+  "max_error": 2.771615982055664e-06,
+  "nearest": {
+    "id": "T044",
+    "actual": "Normal",
+    "archived": 0.5160920023918152,
+    "reference": 0.5160920023918152,
+    "integrated": 0.5160917639732361,
+    "index": 1,
+    "label": "Abnormal",
+    "max_error": 2.384185791015625e-07
+  },
+  "cases": [
+    {
+      "id": "T001",
+      "actual": "Abnormal",
+      "archived": 0.999708890914917,
+      "reference": 0.999708890914917,
+      "integrated": 0.9997088313102722,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 5.960464477539063e-08
+    },
+    {
+      "id": "T002",
+      "actual": "Abnormal",
+      "archived": 1.0,
+      "reference": 1.0,
+      "integrated": 1.0,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T003",
+      "actual": "Abnormal",
+      "archived": 0.9999998807907104,
+      "reference": 0.9999998807907104,
+      "integrated": 0.9999998807907104,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T004",
+      "actual": "Abnormal",
+      "archived": 0.9984957575798035,
+      "reference": 0.9984957575798035,
+      "integrated": 0.9984957575798035,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T005",
+      "actual": "Abnormal",
+      "archived": 0.9999516606330872,
+      "reference": 0.9999516606330872,
+      "integrated": 0.9999516606330872,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T006",
+      "actual": "Abnormal",
+      "archived": 0.9999740719795227,
+      "reference": 0.9999740719795227,
+      "integrated": 0.9999740719795227,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T007",
+      "actual": "Abnormal",
+      "archived": 0.9999150633811951,
+      "reference": 0.9999150633811951,
+      "integrated": 0.9999150633811951,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T008",
+      "actual": "Abnormal",
+      "archived": 0.9994832873344421,
+      "reference": 0.9994832873344421,
+      "integrated": 0.9994832873344421,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T009",
+      "actual": "Abnormal",
+      "archived": 0.9983662962913513,
+      "reference": 0.9983662962913513,
+      "integrated": 0.9983662962913513,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T010",
+      "actual": "Abnormal",
+      "archived": 0.999998927116394,
+      "reference": 0.999998927116394,
+      "integrated": 0.999998927116394,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T011",
+      "actual": "Abnormal",
+      "archived": 0.9999999403953552,
+      "reference": 0.9999999403953552,
+      "integrated": 0.9999999403953552,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T012",
+      "actual": "Abnormal",
+      "archived": 0.9993295669555664,
+      "reference": 0.9993295669555664,
+      "integrated": 0.9993295669555664,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T013",
+      "actual": "Abnormal",
+      "archived": 1.0,
+      "reference": 1.0,
+      "integrated": 1.0,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T014",
+      "actual": "Abnormal",
+      "archived": 0.871599018573761,
+      "reference": 0.871599018573761,
+      "integrated": 0.871597170829773,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 1.8477439880371094e-06
+    },
+    {
+      "id": "T015",
+      "actual": "Abnormal",
+      "archived": 0.999737024307251,
+      "reference": 0.999737024307251,
+      "integrated": 0.999737024307251,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T016",
+      "actual": "Abnormal",
+      "archived": 0.9974595904350281,
+      "reference": 0.9974595904350281,
+      "integrated": 0.9974595904350281,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T017",
+      "actual": "Abnormal",
+      "archived": 0.9987978339195251,
+      "reference": 0.9987978339195251,
+      "integrated": 0.9987978339195251,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T018",
+      "actual": "Abnormal",
+      "archived": 0.9999998211860657,
+      "reference": 0.9999998211860657,
+      "integrated": 0.9999998211860657,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T019",
+      "actual": "Abnormal",
+      "archived": 0.824899435043335,
+      "reference": 0.824899435043335,
+      "integrated": 0.8248993754386902,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 5.960464477539063e-08
+    },
+    {
+      "id": "T020",
+      "actual": "Abnormal",
+      "archived": 0.9979433417320251,
+      "reference": 0.9979433417320251,
+      "integrated": 0.9979433417320251,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T021",
+      "actual": "Abnormal",
+      "archived": 0.9999968409538269,
+      "reference": 0.9999968409538269,
+      "integrated": 0.9999968409538269,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T022",
+      "actual": "Abnormal",
+      "archived": 0.9997631311416626,
+      "reference": 0.9997631311416626,
+      "integrated": 0.9997631311416626,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T023",
+      "actual": "Abnormal",
+      "archived": 0.9880367517471313,
+      "reference": 0.9880367517471313,
+      "integrated": 0.9880365133285522,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 2.384185791015625e-07
+    },
+    {
+      "id": "T024",
+      "actual": "Abnormal",
+      "archived": 0.9999999403953552,
+      "reference": 0.9999999403953552,
+      "integrated": 0.9999999403953552,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T025",
+      "actual": "Abnormal",
+      "archived": 0.7308278679847717,
+      "reference": 0.7308278679847717,
+      "integrated": 0.7308270335197449,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 8.344650268554688e-07
+    },
+    {
+      "id": "T026",
+      "actual": "Abnormal",
+      "archived": 0.6096246838569641,
+      "reference": 0.6096246838569641,
+      "integrated": 0.6096243262290955,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 3.5762786865234375e-07
+    },
+    {
+      "id": "T027",
+      "actual": "Abnormal",
+      "archived": 0.7740396857261658,
+      "reference": 0.7740396857261658,
+      "integrated": 0.774039089679718,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 5.960464477539062e-07
+    },
+    {
+      "id": "T028",
+      "actual": "Abnormal",
+      "archived": 0.9999974370002747,
+      "reference": 0.9999974370002747,
+      "integrated": 0.9999974370002747,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T029",
+      "actual": "Abnormal",
+      "archived": 0.7189078330993652,
+      "reference": 0.7189078330993652,
+      "integrated": 0.7189072966575623,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 5.364418029785156e-07
+    },
+    {
+      "id": "T030",
+      "actual": "Abnormal",
+      "archived": 0.9988960027694702,
+      "reference": 0.9988960027694702,
+      "integrated": 0.9988960027694702,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T031",
+      "actual": "Abnormal",
+      "archived": 0.5911753177642822,
+      "reference": 0.5911753177642822,
+      "integrated": 0.5911747813224792,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 5.364418029785156e-07
+    },
+    {
+      "id": "T032",
+      "actual": "Abnormal",
+      "archived": 0.19562433660030365,
+      "reference": 0.19562433660030365,
+      "integrated": 0.19562305510044098,
+      "index": 0,
+      "label": "Normal",
+      "max_error": 1.2814998626708984e-06
+    },
+    {
+      "id": "T033",
+      "actual": "Abnormal",
+      "archived": 0.9997889995574951,
+      "reference": 0.9997889995574951,
+      "integrated": 0.9997889995574951,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T034",
+      "actual": "Abnormal",
+      "archived": 0.9956486225128174,
+      "reference": 0.9956486225128174,
+      "integrated": 0.9956486225128174,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T035",
+      "actual": "Abnormal",
+      "archived": 0.23506687581539154,
+      "reference": 0.23506687581539154,
+      "integrated": 0.23506487905979156,
+      "index": 0,
+      "label": "Normal",
+      "max_error": 1.996755599975586e-06
+    },
+    {
+      "id": "T036",
+      "actual": "Abnormal",
+      "archived": 0.9989349842071533,
+      "reference": 0.9989349842071533,
+      "integrated": 0.9989349842071533,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T037",
+      "actual": "Abnormal",
+      "archived": 0.933357834815979,
+      "reference": 0.933357834815979,
+      "integrated": 0.933358371257782,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 5.364418029785156e-07
+    },
+    {
+      "id": "T038",
+      "actual": "Abnormal",
+      "archived": 0.9942618608474731,
+      "reference": 0.9942618608474731,
+      "integrated": 0.9942618012428284,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 5.960464477539063e-08
+    },
+    {
+      "id": "T039",
+      "actual": "Abnormal",
+      "archived": 0.5280889868736267,
+      "reference": 0.5280889868736267,
+      "integrated": 0.5280880331993103,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 9.5367431640625e-07
+    },
+    {
+      "id": "T040",
+      "actual": "Normal",
+      "archived": 0.4617411494255066,
+      "reference": 0.4617411494255066,
+      "integrated": 0.46174049377441406,
+      "index": 0,
+      "label": "Normal",
+      "max_error": 6.556510925292969e-07
+    },
+    {
+      "id": "T041",
+      "actual": "Normal",
+      "archived": 0.5700986385345459,
+      "reference": 0.5700986385345459,
+      "integrated": 0.5700977444648743,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 8.940696716308594e-07
+    },
+    {
+      "id": "T042",
+      "actual": "Normal",
+      "archived": 0.6526250839233398,
+      "reference": 0.6526250839233398,
+      "integrated": 0.6526252031326294,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 1.1920928955078125e-07
+    },
+    {
+      "id": "T043",
+      "actual": "Normal",
+      "archived": 0.2382793128490448,
+      "reference": 0.2382793128490448,
+      "integrated": 0.23827746510505676,
+      "index": 0,
+      "label": "Normal",
+      "max_error": 1.8477439880371094e-06
+    },
+    {
+      "id": "T044",
+      "actual": "Normal",
+      "archived": 0.5160920023918152,
+      "reference": 0.5160920023918152,
+      "integrated": 0.5160917639732361,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 2.384185791015625e-07
+    },
+    {
+      "id": "T045",
+      "actual": "Normal",
+      "archived": 0.9579830169677734,
+      "reference": 0.9579830169677734,
+      "integrated": 0.9579825401306152,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 4.76837158203125e-07
+    },
+    {
+      "id": "T046",
+      "actual": "Normal",
+      "archived": 0.04502861201763153,
+      "reference": 0.04502861201763153,
+      "integrated": 0.04502837359905243,
+      "index": 0,
+      "label": "Normal",
+      "max_error": 2.384185791015625e-07
+    },
+    {
+      "id": "T047",
+      "actual": "Normal",
+      "archived": 0.04117005690932274,
+      "reference": 0.04117005690932274,
+      "integrated": 0.04116988554596901,
+      "index": 0,
+      "label": "Normal",
+      "max_error": 1.7136335372924805e-07
+    },
+    {
+      "id": "T048",
+      "actual": "Normal",
+      "archived": 0.12787173688411713,
+      "reference": 0.12787173688411713,
+      "integrated": 0.12787163257598877,
+      "index": 0,
+      "label": "Normal",
+      "max_error": 1.043081283569336e-07
+    },
+    {
+      "id": "T049",
+      "actual": "Normal",
+      "archived": 0.7967302203178406,
+      "reference": 0.7967302203178406,
+      "integrated": 0.7967290282249451,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 1.1920928955078125e-06
+    },
+    {
+      "id": "T050",
+      "actual": "Normal",
+      "archived": 0.22969821095466614,
+      "reference": 0.22969821095466614,
+      "integrated": 0.2296968698501587,
+      "index": 0,
+      "label": "Normal",
+      "max_error": 1.341104507446289e-06
+    },
+    {
+      "id": "T051",
+      "actual": "Normal",
+      "archived": 0.005921739619225264,
+      "reference": 0.005921739619225264,
+      "integrated": 0.005921703297644854,
+      "index": 0,
+      "label": "Normal",
+      "max_error": 3.632158041000366e-08
+    },
+    {
+      "id": "T052",
+      "actual": "Normal",
+      "archived": 0.2704329490661621,
+      "reference": 0.2704329490661621,
+      "integrated": 0.27043017745018005,
+      "index": 0,
+      "label": "Normal",
+      "max_error": 2.771615982055664e-06
+    },
+    {
+      "id": "T053",
+      "actual": "Normal",
+      "archived": 0.03343939781188965,
+      "reference": 0.03343939781188965,
+      "integrated": 0.03343939781188965,
+      "index": 0,
+      "label": "Normal",
+      "max_error": 0.0
+    },
+    {
+      "id": "T054",
+      "actual": "Normal",
+      "archived": 0.5950089693069458,
+      "reference": 0.5950089693069458,
+      "integrated": 0.5950083136558533,
+      "index": 1,
+      "label": "Abnormal",
+      "max_error": 6.556510925292969e-07
+    }
+  ]
+}

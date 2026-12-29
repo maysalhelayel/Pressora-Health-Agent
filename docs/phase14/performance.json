@@ -1,0 +1,107 @@
+﻿{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "python": "3.12.2",
+  "runs": [
+    {
+      "size": 30,
+      "milliseconds": {
+        "first": 6.653,
+        "next": 2.737,
+        "filtered": 3.194,
+        "detail": 7.928,
+        "correct_including_refresh": 58.733,
+        "pattern_review": 37.791,
+        "settings": 4.441,
+        "schedule": 14.484,
+        "delete_account": 145.36
+      },
+      "journal": "delete",
+      "page_lengths": [
+        20,
+        10
+      ],
+      "peak_kib": 229308
+    },
+    {
+      "size": 100,
+      "milliseconds": {
+        "first": 6.375,
+        "next": 2.86,
+        "filtered": 3.448,
+        "detail": 7.575,
+        "correct_including_refresh": 366.719,
+        "pattern_review": 201.599,
+        "settings": 2.227,
+        "schedule": 31.873,
+        "delete_account": 123.433
+      },
+      "journal": "delete",
+      "page_lengths": [
+        20,
+        20
+      ],
+      "peak_kib": 238056
+    },
+    {
+      "size": 1000,
+      "milliseconds": {
+        "first": 10.573,
+        "next": 4.852,
+        "filtered": 6.485,
+        "detail": 11.869,
+        "correct_including_refresh": 983.662,
+        "pattern_review": 339.53,
+        "settings": 2.599,
+        "schedule": 32.07,
+        "delete_account": 131.91
+      },
+      "journal": "delete",
+      "page_lengths": [
+        20,
+        20
+      ],
+      "peak_kib": 248612
+    },
+    {
+      "size": 5000,
+      "milliseconds": {
+        "first": 6.704,
+        "next": 2.694,
+        "filtered": 4.661,
+        "detail": 16.568,
+        "correct_including_refresh": 1908.596,
+        "pattern_review": 1094.119,
+        "settings": 2.97,
+        "schedule": 33.902,
+        "delete_account": 171.683
+      },
+      "journal": "delete",
+      "page_lengths": [
+        20,
+        20
+      ],
+      "peak_kib": 272644
+    },
+    {
+      "size": 10000,
+      "milliseconds": {
+        "first": 11.159,
+        "next": 2.82,
+        "filtered": 9.628,
+        "detail": 34.771,
+        "correct_including_refresh": 3602.873,
+        "pattern_review": 2042.85,
+        "settings": 2.817,
+        "schedule": 16.735,
+        "delete_account": 228.051
+      },
+      "journal": "delete",
+      "page_lengths": [
+        20,
+        20
+      ],
+      "peak_kib": 298716
+    }
+  ]
+}

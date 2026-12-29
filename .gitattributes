@@ -1,0 +1,5 @@
+* text=auto
+*.keras binary
+*.png binary
+*.pdf binary
+pressora/assets/ecg/model_metadata.json -text

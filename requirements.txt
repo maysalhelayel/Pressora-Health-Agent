@@ -1,0 +1,16 @@
+# Compatibility baseline: Python 3.12
+flet[desktop]==0.28.3
+flet-cli==0.28.3
+# Flet Web 0.28.3 passes FastAPI's deprecated openapi_prefix argument.
+fastapi==0.115.12
+SQLAlchemy==2.0.48
+pandas==2.2.3
+numpy==2.2.6
+scikit-learn==1.6.1
+argon2-cffi==23.1.0
+pytest==8.3.5
+tzdata==2026.6
+
+pillow==13.0.0
+reportlab==4.4.4
+pypdf==6.4.1

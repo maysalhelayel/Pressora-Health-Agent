@@ -1,0 +1,3703 @@
+[
+  {
+    "scenario": "Within targets",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "consistent",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "comparison",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "analysis",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "all_within",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      }
+    ],
+    "expected_rules": [
+      "G01",
+      "G02",
+      "T02"
+    ],
+    "actual_rules": [
+      "G01",
+      "G02",
+      "T02"
+    ],
+    "expected_conclusions": [
+      "comparable",
+      "usable",
+      "within"
+    ],
+    "actual_conclusions": [
+      "comparable",
+      "usable",
+      "within"
+    ],
+    "expected_action": "EXPLAIN_TARGETS",
+    "selected_action": "EXPLAIN_TARGETS",
+    "explanation_trace": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 101
+      },
+      "timestamp": "2025-04-07T12:00:00+00:00",
+      "initial": [
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "all_within",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "analysis",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "comparison",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "consistent",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        }
+      ],
+      "trace": [
+        {
+          "rule": "G01",
+          "version": "7.0.1",
+          "priority": 900,
+          "premises": [
+            "consistent",
+            "comparison"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "comparable",
+            "value": "yes",
+            "source": "G01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The saved comparison matches the recorded values and target snapshot.",
+          "agenda": [
+            "G01"
+          ]
+        },
+        {
+          "rule": "G02",
+          "version": "7.0.1",
+          "priority": 890,
+          "premises": [
+            "comparable",
+            "analysis"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "usable",
+            "value": "yes",
+            "source": "G02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The analysis is bound to this reading and its eligible history.",
+          "agenda": [
+            "G02",
+            "T02"
+          ]
+        },
+        {
+          "rule": "T02",
+          "version": "7.0.1",
+          "priority": 500,
+          "premises": [
+            "comparable",
+            "all_within"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "within",
+            "value": "yes",
+            "source": "T02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "All three readings fall within their configured targets.",
+          "agenda": [
+            "T02"
+          ]
+        }
+      ],
+      "decision": {
+        "primary": "EXPLAIN_TARGETS",
+        "selected_rule": "T02",
+        "message": "All three readings fall within their configured targets.",
+        "secondary": []
+      },
+      "missing": [],
+      "limitations": [
+        "Clinical safety assessment has not been implemented.",
+        "Associations do not establish cause. Device accuracy is unverified."
+      ],
+      "algorithm_version": "7.0",
+      "rule_version": "7.0.1"
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Outside target",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "consistent",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "comparison",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "analysis",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "outside",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      }
+    ],
+    "expected_rules": [
+      "G01",
+      "G02",
+      "T03"
+    ],
+    "actual_rules": [
+      "G01",
+      "G02",
+      "T03"
+    ],
+    "expected_conclusions": [
+      "comparable",
+      "usable",
+      "deviation"
+    ],
+    "actual_conclusions": [
+      "comparable",
+      "usable",
+      "deviation"
+    ],
+    "expected_action": "EXPLAIN_TARGETS",
+    "selected_action": "EXPLAIN_TARGETS",
+    "explanation_trace": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 101
+      },
+      "timestamp": "2025-04-07T12:00:00+00:00",
+      "initial": [
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "analysis",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "comparison",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "consistent",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "outside",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        }
+      ],
+      "trace": [
+        {
+          "rule": "G01",
+          "version": "7.0.1",
+          "priority": 900,
+          "premises": [
+            "consistent",
+            "comparison"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "comparable",
+            "value": "yes",
+            "source": "G01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The saved comparison matches the recorded values and target snapshot.",
+          "agenda": [
+            "G01"
+          ]
+        },
+        {
+          "rule": "G02",
+          "version": "7.0.1",
+          "priority": 890,
+          "premises": [
+            "comparable",
+            "analysis"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "usable",
+            "value": "yes",
+            "source": "G02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The analysis is bound to this reading and its eligible history.",
+          "agenda": [
+            "G02",
+            "T03"
+          ]
+        },
+        {
+          "rule": "T03",
+          "version": "7.0.1",
+          "priority": 650,
+          "premises": [
+            "comparable",
+            "outside"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "deviation",
+            "value": "yes",
+            "source": "T03",
+            "status": "AVAILABLE"
+          },
+          "explanation": "At least one reading is outside a configured target.",
+          "agenda": [
+            "T03"
+          ]
+        }
+      ],
+      "decision": {
+        "primary": "EXPLAIN_TARGETS",
+        "selected_rule": "T03",
+        "message": "At least one reading is outside a configured target.",
+        "secondary": []
+      },
+      "missing": [],
+      "limitations": [
+        "Clinical safety assessment has not been implemented.",
+        "Associations do not establish cause. Device accuracy is unverified."
+      ],
+      "algorithm_version": "7.0",
+      "rule_version": "7.0.1"
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Missing target",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "consistent",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "comparison",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "analysis",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "missing_target",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      }
+    ],
+    "expected_rules": [
+      "G01",
+      "G02",
+      "T01"
+    ],
+    "actual_rules": [
+      "G01",
+      "G02",
+      "T01"
+    ],
+    "expected_conclusions": [
+      "comparable",
+      "usable",
+      "target_gap"
+    ],
+    "actual_conclusions": [
+      "comparable",
+      "usable",
+      "target_gap"
+    ],
+    "expected_action": "EXPLAIN_TARGETS",
+    "selected_action": "EXPLAIN_TARGETS",
+    "explanation_trace": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 101
+      },
+      "timestamp": "2025-04-07T12:00:00+00:00",
+      "initial": [
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "analysis",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "comparison",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "consistent",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "missing_target",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        }
+      ],
+      "trace": [
+        {
+          "rule": "G01",
+          "version": "7.0.1",
+          "priority": 900,
+          "premises": [
+            "consistent",
+            "comparison"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "comparable",
+            "value": "yes",
+            "source": "G01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The saved comparison matches the recorded values and target snapshot.",
+          "agenda": [
+            "G01"
+          ]
+        },
+        {
+          "rule": "G02",
+          "version": "7.0.1",
+          "priority": 890,
+          "premises": [
+            "comparable",
+            "analysis"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "usable",
+            "value": "yes",
+            "source": "G02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The analysis is bound to this reading and its eligible history.",
+          "agenda": [
+            "G02",
+            "T01"
+          ]
+        },
+        {
+          "rule": "T01",
+          "version": "7.0.1",
+          "priority": 510,
+          "premises": [
+            "comparable",
+            "missing_target"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "target_gap",
+            "value": "yes",
+            "source": "T01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "At least one measurement has no configured target.",
+          "agenda": [
+            "T01"
+          ]
+        }
+      ],
+      "decision": {
+        "primary": "EXPLAIN_TARGETS",
+        "selected_rule": "T01",
+        "message": "At least one measurement has no configured target.",
+        "secondary": []
+      },
+      "missing": [],
+      "limitations": [
+        "Clinical safety assessment has not been implemented.",
+        "Associations do not establish cause. Device accuracy is unverified."
+      ],
+      "algorithm_version": "7.0",
+      "rule_version": "7.0.1"
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Insufficient anomaly history",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "consistent",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "comparison",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "analysis",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "forest",
+        "value": "limited",
+        "source": "synthetic",
+        "status": "INSUFFICIENT_DATA"
+      }
+    ],
+    "expected_rules": [
+      "G01",
+      "G02",
+      "A03"
+    ],
+    "actual_rules": [
+      "G01",
+      "G02",
+      "A03"
+    ],
+    "expected_conclusions": [
+      "comparable",
+      "usable",
+      "limited"
+    ],
+    "actual_conclusions": [
+      "comparable",
+      "usable",
+      "limited"
+    ],
+    "expected_action": "EXPLAIN_INSUFFICIENT_DATA",
+    "selected_action": "EXPLAIN_INSUFFICIENT_DATA",
+    "explanation_trace": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 101
+      },
+      "timestamp": "2025-04-07T12:00:00+00:00",
+      "initial": [
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "analysis",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "comparison",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "consistent",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "forest",
+          "value": "limited",
+          "source": "synthetic",
+          "status": "INSUFFICIENT_DATA"
+        }
+      ],
+      "trace": [
+        {
+          "rule": "G01",
+          "version": "7.0.1",
+          "priority": 900,
+          "premises": [
+            "consistent",
+            "comparison"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "comparable",
+            "value": "yes",
+            "source": "G01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The saved comparison matches the recorded values and target snapshot.",
+          "agenda": [
+            "G01"
+          ]
+        },
+        {
+          "rule": "G02",
+          "version": "7.0.1",
+          "priority": 890,
+          "premises": [
+            "comparable",
+            "analysis"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "usable",
+            "value": "yes",
+            "source": "G02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The analysis is bound to this reading and its eligible history.",
+          "agenda": [
+            "G02"
+          ]
+        },
+        {
+          "rule": "A03",
+          "version": "7.0.1",
+          "priority": 550,
+          "premises": [
+            "usable",
+            "forest"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "limited",
+            "value": "yes",
+            "source": "A03",
+            "status": "AVAILABLE"
+          },
+          "explanation": "There is insufficient historical evidence for an anomaly score.",
+          "agenda": [
+            "A03"
+          ]
+        }
+      ],
+      "decision": {
+        "primary": "EXPLAIN_INSUFFICIENT_DATA",
+        "selected_rule": "A03",
+        "message": "There is insufficient historical evidence for an anomaly score.",
+        "secondary": []
+      },
+      "missing": [
+        "forest: INSUFFICIENT_DATA"
+      ],
+      "limitations": [
+        "Clinical safety assessment has not been implemented.",
+        "Associations do not establish cause. Device accuracy is unverified."
+      ],
+      "algorithm_version": "7.0",
+      "rule_version": "7.0.1"
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Within and flagged",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "consistent",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "comparison",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "analysis",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "all_within",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "outlier",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      }
+    ],
+    "expected_rules": [
+      "G01",
+      "G02",
+      "A01",
+      "T02",
+      "C02"
+    ],
+    "actual_rules": [
+      "G01",
+      "G02",
+      "A01",
+      "T02",
+      "C02"
+    ],
+    "expected_conclusions": [
+      "comparable",
+      "usable",
+      "flag",
+      "within",
+      "within_flagged"
+    ],
+    "actual_conclusions": [
+      "comparable",
+      "usable",
+      "flag",
+      "within",
+      "within_flagged"
+    ],
+    "expected_action": "PRESENT_MULTIPLE",
+    "selected_action": "PRESENT_MULTIPLE",
+    "explanation_trace": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 101
+      },
+      "timestamp": "2025-04-07T12:00:00+00:00",
+      "initial": [
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "all_within",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "analysis",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "comparison",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "consistent",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "outlier",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        }
+      ],
+      "trace": [
+        {
+          "rule": "G01",
+          "version": "7.0.1",
+          "priority": 900,
+          "premises": [
+            "consistent",
+            "comparison"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "comparable",
+            "value": "yes",
+            "source": "G01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The saved comparison matches the recorded values and target snapshot.",
+          "agenda": [
+            "G01"
+          ]
+        },
+        {
+          "rule": "G02",
+          "version": "7.0.1",
+          "priority": 890,
+          "premises": [
+            "comparable",
+            "analysis"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "usable",
+            "value": "yes",
+            "source": "G02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The analysis is bound to this reading and its eligible history.",
+          "agenda": [
+            "G02",
+            "T02"
+          ]
+        },
+        {
+          "rule": "A01",
+          "version": "7.0.1",
+          "priority": 700,
+          "premises": [
+            "usable",
+            "outlier"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "flag",
+            "value": "yes",
+            "source": "A01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "This reading was statistically unusual relative to earlier readings.",
+          "agenda": [
+            "A01",
+            "T02"
+          ]
+        },
+        {
+          "rule": "T02",
+          "version": "7.0.1",
+          "priority": 500,
+          "premises": [
+            "comparable",
+            "all_within"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "within",
+            "value": "yes",
+            "source": "T02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "All three readings fall within their configured targets.",
+          "agenda": [
+            "T02"
+          ]
+        },
+        {
+          "rule": "C02",
+          "version": "7.0.1",
+          "priority": 760,
+          "premises": [
+            "within",
+            "flag"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "within_flagged",
+            "value": "yes",
+            "source": "C02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The readings meet the configured targets and differ statistically from prior readings.",
+          "agenda": [
+            "C02"
+          ]
+        }
+      ],
+      "decision": {
+        "primary": "PRESENT_MULTIPLE",
+        "selected_rule": "C02",
+        "message": "The readings meet the configured targets and differ statistically from prior readings.",
+        "secondary": []
+      },
+      "missing": [],
+      "limitations": [
+        "Clinical safety assessment has not been implemented.",
+        "Associations do not establish cause. Device accuracy is unverified."
+      ],
+      "algorithm_version": "7.0",
+      "rule_version": "7.0.1"
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Outside without flag",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "consistent",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "comparison",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "analysis",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "outside",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "unflagged",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      }
+    ],
+    "expected_rules": [
+      "G01",
+      "G02",
+      "T03",
+      "A02",
+      "C03"
+    ],
+    "actual_rules": [
+      "G01",
+      "G02",
+      "T03",
+      "A02",
+      "C03"
+    ],
+    "expected_conclusions": [
+      "comparable",
+      "usable",
+      "deviation",
+      "no_flag",
+      "outside_unflagged"
+    ],
+    "actual_conclusions": [
+      "comparable",
+      "usable",
+      "deviation",
+      "no_flag",
+      "outside_unflagged"
+    ],
+    "expected_action": "PRESENT_MULTIPLE",
+    "selected_action": "PRESENT_MULTIPLE",
+    "explanation_trace": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 101
+      },
+      "timestamp": "2025-04-07T12:00:00+00:00",
+      "initial": [
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "analysis",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "comparison",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "consistent",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "outside",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "unflagged",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        }
+      ],
+      "trace": [
+        {
+          "rule": "G01",
+          "version": "7.0.1",
+          "priority": 900,
+          "premises": [
+            "consistent",
+            "comparison"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "comparable",
+            "value": "yes",
+            "source": "G01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The saved comparison matches the recorded values and target snapshot.",
+          "agenda": [
+            "G01"
+          ]
+        },
+        {
+          "rule": "G02",
+          "version": "7.0.1",
+          "priority": 890,
+          "premises": [
+            "comparable",
+            "analysis"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "usable",
+            "value": "yes",
+            "source": "G02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The analysis is bound to this reading and its eligible history.",
+          "agenda": [
+            "G02",
+            "T03"
+          ]
+        },
+        {
+          "rule": "T03",
+          "version": "7.0.1",
+          "priority": 650,
+          "premises": [
+            "comparable",
+            "outside"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "deviation",
+            "value": "yes",
+            "source": "T03",
+            "status": "AVAILABLE"
+          },
+          "explanation": "At least one reading is outside a configured target.",
+          "agenda": [
+            "T03",
+            "A02"
+          ]
+        },
+        {
+          "rule": "A02",
+          "version": "7.0.1",
+          "priority": 400,
+          "premises": [
+            "usable",
+            "unflagged"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "no_flag",
+            "value": "yes",
+            "source": "A02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The model did not flag this reading. This does not assess medical safety.",
+          "agenda": [
+            "A02"
+          ]
+        },
+        {
+          "rule": "C03",
+          "version": "7.0.1",
+          "priority": 755,
+          "premises": [
+            "deviation",
+            "no_flag"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "outside_unflagged",
+            "value": "yes",
+            "source": "C03",
+            "status": "AVAILABLE"
+          },
+          "explanation": "At least one reading is outside its target. The model issued no statistical flag.",
+          "agenda": [
+            "C03"
+          ]
+        }
+      ],
+      "decision": {
+        "primary": "PRESENT_MULTIPLE",
+        "selected_rule": "C03",
+        "message": "At least one reading is outside its target. The model issued no statistical flag.",
+        "secondary": []
+      },
+      "missing": [],
+      "limitations": [
+        "Clinical safety assessment has not been implemented.",
+        "Associations do not establish cause. Device accuracy is unverified."
+      ],
+      "algorithm_version": "7.0",
+      "rule_version": "7.0.1"
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Repeated deviations",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "consistent",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "comparison",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "analysis",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "outside",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "run",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      }
+    ],
+    "expected_rules": [
+      "G01",
+      "G02",
+      "T03",
+      "H01",
+      "C01"
+    ],
+    "actual_rules": [
+      "G01",
+      "G02",
+      "T03",
+      "H01",
+      "C01"
+    ],
+    "expected_conclusions": [
+      "comparable",
+      "usable",
+      "deviation",
+      "repeated",
+      "review_run"
+    ],
+    "actual_conclusions": [
+      "comparable",
+      "usable",
+      "deviation",
+      "repeated",
+      "review_run"
+    ],
+    "expected_action": "REVIEW_INFORMATION",
+    "selected_action": "REVIEW_INFORMATION",
+    "explanation_trace": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 101
+      },
+      "timestamp": "2025-04-07T12:00:00+00:00",
+      "initial": [
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "analysis",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "comparison",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "consistent",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "outside",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "run",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        }
+      ],
+      "trace": [
+        {
+          "rule": "G01",
+          "version": "7.0.1",
+          "priority": 900,
+          "premises": [
+            "consistent",
+            "comparison"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "comparable",
+            "value": "yes",
+            "source": "G01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The saved comparison matches the recorded values and target snapshot.",
+          "agenda": [
+            "G01"
+          ]
+        },
+        {
+          "rule": "G02",
+          "version": "7.0.1",
+          "priority": 890,
+          "premises": [
+            "comparable",
+            "analysis"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "usable",
+            "value": "yes",
+            "source": "G02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The analysis is bound to this reading and its eligible history.",
+          "agenda": [
+            "G02",
+            "T03"
+          ]
+        },
+        {
+          "rule": "T03",
+          "version": "7.0.1",
+          "priority": 650,
+          "premises": [
+            "comparable",
+            "outside"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "deviation",
+            "value": "yes",
+            "source": "T03",
+            "status": "AVAILABLE"
+          },
+          "explanation": "At least one reading is outside a configured target.",
+          "agenda": [
+            "T03",
+            "H01"
+          ]
+        },
+        {
+          "rule": "H01",
+          "version": "7.0.1",
+          "priority": 610,
+          "premises": [
+            "usable",
+            "run"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "repeated",
+            "value": "yes",
+            "source": "H01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The history includes consecutive deviations against unchanged bounds.",
+          "agenda": [
+            "H01"
+          ]
+        },
+        {
+          "rule": "C01",
+          "version": "7.0.1",
+          "priority": 730,
+          "premises": [
+            "deviation",
+            "repeated"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "review_run",
+            "value": "yes",
+            "source": "C01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "Review the current target difference alongside the recorded deviation history.",
+          "agenda": [
+            "C01"
+          ]
+        }
+      ],
+      "decision": {
+        "primary": "REVIEW_INFORMATION",
+        "selected_rule": "C01",
+        "message": "Review the current target difference alongside the recorded deviation history.",
+        "secondary": []
+      },
+      "missing": [],
+      "limitations": [
+        "Clinical safety assessment has not been implemented.",
+        "Associations do not establish cause. Device accuracy is unverified."
+      ],
+      "algorithm_version": "7.0",
+      "rule_version": "7.0.1"
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Increasing trend",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "consistent",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "comparison",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "analysis",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "increasing",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      }
+    ],
+    "expected_rules": [
+      "G01",
+      "G02",
+      "H02"
+    ],
+    "actual_rules": [
+      "G01",
+      "G02",
+      "H02"
+    ],
+    "expected_conclusions": [
+      "comparable",
+      "usable",
+      "rise"
+    ],
+    "actual_conclusions": [
+      "comparable",
+      "usable",
+      "rise"
+    ],
+    "expected_action": "PRESENT_HISTORY",
+    "selected_action": "PRESENT_HISTORY",
+    "explanation_trace": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 101
+      },
+      "timestamp": "2025-04-07T12:00:00+00:00",
+      "initial": [
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "analysis",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "comparison",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "consistent",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "increasing",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        }
+      ],
+      "trace": [
+        {
+          "rule": "G01",
+          "version": "7.0.1",
+          "priority": 900,
+          "premises": [
+            "consistent",
+            "comparison"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "comparable",
+            "value": "yes",
+            "source": "G01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The saved comparison matches the recorded values and target snapshot.",
+          "agenda": [
+            "G01"
+          ]
+        },
+        {
+          "rule": "G02",
+          "version": "7.0.1",
+          "priority": 890,
+          "premises": [
+            "comparable",
+            "analysis"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "usable",
+            "value": "yes",
+            "source": "G02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The analysis is bound to this reading and its eligible history.",
+          "agenda": [
+            "G02"
+          ]
+        },
+        {
+          "rule": "H02",
+          "version": "7.0.1",
+          "priority": 600,
+          "premises": [
+            "usable",
+            "increasing"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "rise",
+            "value": "yes",
+            "source": "H02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "At least one measured series has an increasing historical trend.",
+          "agenda": [
+            "H02"
+          ]
+        }
+      ],
+      "decision": {
+        "primary": "PRESENT_HISTORY",
+        "selected_rule": "H02",
+        "message": "At least one measured series has an increasing historical trend.",
+        "secondary": []
+      },
+      "missing": [],
+      "limitations": [
+        "Clinical safety assessment has not been implemented.",
+        "Associations do not establish cause. Device accuracy is unverified."
+      ],
+      "algorithm_version": "7.0",
+      "rule_version": "7.0.1"
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Compatible findings",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "consistent",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "comparison",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "analysis",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "increasing",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "recurring",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "adherence_available",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      }
+    ],
+    "expected_rules": [
+      "G01",
+      "G02",
+      "H02",
+      "H04",
+      "C06",
+      "H05"
+    ],
+    "actual_rules": [
+      "G01",
+      "G02",
+      "H02",
+      "H04",
+      "C06",
+      "H05"
+    ],
+    "expected_conclusions": [
+      "comparable",
+      "usable",
+      "rise",
+      "time_pattern",
+      "combined_time",
+      "schedule"
+    ],
+    "actual_conclusions": [
+      "comparable",
+      "usable",
+      "rise",
+      "time_pattern",
+      "combined_time",
+      "schedule"
+    ],
+    "expected_action": "PRESENT_MULTIPLE",
+    "selected_action": "PRESENT_MULTIPLE",
+    "explanation_trace": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 101
+      },
+      "timestamp": "2025-04-07T12:00:00+00:00",
+      "initial": [
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "adherence_available",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "analysis",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "comparison",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "consistent",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "increasing",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "recurring",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        }
+      ],
+      "trace": [
+        {
+          "rule": "G01",
+          "version": "7.0.1",
+          "priority": 900,
+          "premises": [
+            "consistent",
+            "comparison"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "comparable",
+            "value": "yes",
+            "source": "G01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The saved comparison matches the recorded values and target snapshot.",
+          "agenda": [
+            "G01"
+          ]
+        },
+        {
+          "rule": "G02",
+          "version": "7.0.1",
+          "priority": 890,
+          "premises": [
+            "comparable",
+            "analysis"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "usable",
+            "value": "yes",
+            "source": "G02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The analysis is bound to this reading and its eligible history.",
+          "agenda": [
+            "G02"
+          ]
+        },
+        {
+          "rule": "H02",
+          "version": "7.0.1",
+          "priority": 600,
+          "premises": [
+            "usable",
+            "increasing"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "rise",
+            "value": "yes",
+            "source": "H02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "At least one measured series has an increasing historical trend.",
+          "agenda": [
+            "H02",
+            "H04",
+            "H05"
+          ]
+        },
+        {
+          "rule": "H04",
+          "version": "7.0.1",
+          "priority": 590,
+          "premises": [
+            "usable",
+            "recurring"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "time_pattern",
+            "value": "yes",
+            "source": "H04",
+            "status": "AVAILABLE"
+          },
+          "explanation": "Daily group averages differed consistently on paired dates.",
+          "agenda": [
+            "H04",
+            "H05"
+          ]
+        },
+        {
+          "rule": "C06",
+          "version": "7.0.1",
+          "priority": 740,
+          "premises": [
+            "time_pattern",
+            "rise"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "combined_time",
+            "value": "yes",
+            "source": "C06",
+            "status": "AVAILABLE"
+          },
+          "explanation": "A recurring time-of-day difference and an increasing trend were recorded.",
+          "agenda": [
+            "C06",
+            "H05"
+          ]
+        },
+        {
+          "rule": "H05",
+          "version": "7.0.1",
+          "priority": 450,
+          "premises": [
+            "usable",
+            "adherence_available"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "schedule",
+            "value": "yes",
+            "source": "H05",
+            "status": "AVAILABLE"
+          },
+          "explanation": "Recorded schedule coverage is available in Health patterns.",
+          "agenda": [
+            "H05"
+          ]
+        }
+      ],
+      "decision": {
+        "primary": "PRESENT_MULTIPLE",
+        "selected_rule": "C06",
+        "message": "A recurring time-of-day difference and an increasing trend were recorded.",
+        "secondary": [
+          "Recorded schedule coverage is available in Health patterns."
+        ]
+      },
+      "missing": [],
+      "limitations": [
+        "Clinical safety assessment has not been implemented.",
+        "Associations do not establish cause. Device accuracy is unverified."
+      ],
+      "algorithm_version": "7.0",
+      "rule_version": "7.0.1"
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Competing actions",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "consistent",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "comparison",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "analysis",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "check_digits",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "outside",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "outlier",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      }
+    ],
+    "expected_rules": [
+      "I02",
+      "G01",
+      "G02",
+      "A01",
+      "T03",
+      "C04"
+    ],
+    "actual_rules": [
+      "I02",
+      "G01",
+      "G02",
+      "A01",
+      "T03",
+      "C04"
+    ],
+    "expected_conclusions": [
+      "verification",
+      "comparable",
+      "usable",
+      "flag",
+      "deviation",
+      "outside_flagged"
+    ],
+    "actual_conclusions": [
+      "verification",
+      "comparable",
+      "usable",
+      "flag",
+      "deviation",
+      "outside_flagged"
+    ],
+    "expected_action": "VERIFY_MEASUREMENT",
+    "selected_action": "VERIFY_MEASUREMENT",
+    "explanation_trace": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 101
+      },
+      "timestamp": "2025-04-07T12:00:00+00:00",
+      "initial": [
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "analysis",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "check_digits",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "comparison",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "consistent",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "outlier",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "outside",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        }
+      ],
+      "trace": [
+        {
+          "rule": "I02",
+          "version": "7.0.1",
+          "priority": 980,
+          "premises": [
+            "check_digits"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "verification",
+            "value": "yes",
+            "source": "I02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "Verify the entered digits against the device display.",
+          "agenda": [
+            "I02",
+            "G01"
+          ]
+        },
+        {
+          "rule": "G01",
+          "version": "7.0.1",
+          "priority": 900,
+          "premises": [
+            "consistent",
+            "comparison"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "comparable",
+            "value": "yes",
+            "source": "G01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The saved comparison matches the recorded values and target snapshot.",
+          "agenda": [
+            "G01"
+          ]
+        },
+        {
+          "rule": "G02",
+          "version": "7.0.1",
+          "priority": 890,
+          "premises": [
+            "comparable",
+            "analysis"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "usable",
+            "value": "yes",
+            "source": "G02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The analysis is bound to this reading and its eligible history.",
+          "agenda": [
+            "G02",
+            "T03"
+          ]
+        },
+        {
+          "rule": "A01",
+          "version": "7.0.1",
+          "priority": 700,
+          "premises": [
+            "usable",
+            "outlier"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "flag",
+            "value": "yes",
+            "source": "A01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "This reading was statistically unusual relative to earlier readings.",
+          "agenda": [
+            "A01",
+            "T03"
+          ]
+        },
+        {
+          "rule": "T03",
+          "version": "7.0.1",
+          "priority": 650,
+          "premises": [
+            "comparable",
+            "outside"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "deviation",
+            "value": "yes",
+            "source": "T03",
+            "status": "AVAILABLE"
+          },
+          "explanation": "At least one reading is outside a configured target.",
+          "agenda": [
+            "T03"
+          ]
+        },
+        {
+          "rule": "C04",
+          "version": "7.0.1",
+          "priority": 760,
+          "premises": [
+            "deviation",
+            "flag"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "outside_flagged",
+            "value": "yes",
+            "source": "C04",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The reading differs from a configured target and was statistically flagged.",
+          "agenda": [
+            "C04"
+          ]
+        }
+      ],
+      "decision": {
+        "primary": "VERIFY_MEASUREMENT",
+        "selected_rule": "I02",
+        "message": "Verify the entered digits against the device display.",
+        "secondary": [
+          "The reading differs from a configured target and was statistically flagged.",
+          "This reading was statistically unusual relative to earlier readings.",
+          "At least one reading is outside a configured target."
+        ]
+      },
+      "missing": [],
+      "limitations": [
+        "Clinical safety assessment has not been implemented.",
+        "Associations do not establish cause. Device accuracy is unverified."
+      ],
+      "algorithm_version": "7.0",
+      "rule_version": "7.0.1"
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Inconsistent input",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "inconsistent",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      }
+    ],
+    "expected_rules": [
+      "I01"
+    ],
+    "actual_rules": [
+      "I01"
+    ],
+    "expected_conclusions": [
+      "correction"
+    ],
+    "actual_conclusions": [
+      "correction"
+    ],
+    "expected_action": "CORRECT_INPUT",
+    "selected_action": "CORRECT_INPUT",
+    "explanation_trace": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 101
+      },
+      "timestamp": "2025-04-07T12:00:00+00:00",
+      "initial": [
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "inconsistent",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        }
+      ],
+      "trace": [
+        {
+          "rule": "I01",
+          "version": "7.0.1",
+          "priority": 990,
+          "premises": [
+            "inconsistent"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "correction",
+            "value": "yes",
+            "source": "I01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "Check both pressure entries or measure again. Systolic must exceed diastolic.",
+          "agenda": [
+            "I01"
+          ]
+        }
+      ],
+      "decision": {
+        "primary": "CORRECT_INPUT",
+        "selected_rule": "I01",
+        "message": "Check both pressure entries or measure again. Systolic must exceed diastolic.",
+        "secondary": []
+      },
+      "missing": [],
+      "limitations": [
+        "Clinical safety assessment has not been implemented.",
+        "Associations do not establish cause. Device accuracy is unverified."
+      ],
+      "algorithm_version": "7.0",
+      "rule_version": "7.0.1"
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Verification required",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "check_digits",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      }
+    ],
+    "expected_rules": [
+      "I02"
+    ],
+    "actual_rules": [
+      "I02"
+    ],
+    "expected_conclusions": [
+      "verification"
+    ],
+    "actual_conclusions": [
+      "verification"
+    ],
+    "expected_action": "VERIFY_MEASUREMENT",
+    "selected_action": "VERIFY_MEASUREMENT",
+    "explanation_trace": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 101
+      },
+      "timestamp": "2025-04-07T12:00:00+00:00",
+      "initial": [
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "check_digits",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        }
+      ],
+      "trace": [
+        {
+          "rule": "I02",
+          "version": "7.0.1",
+          "priority": 980,
+          "premises": [
+            "check_digits"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "verification",
+            "value": "yes",
+            "source": "I02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "Verify the entered digits against the device display.",
+          "agenda": [
+            "I02"
+          ]
+        }
+      ],
+      "decision": {
+        "primary": "VERIFY_MEASUREMENT",
+        "selected_rule": "I02",
+        "message": "Verify the entered digits against the device display.",
+        "secondary": []
+      },
+      "missing": [],
+      "limitations": [
+        "Clinical safety assessment has not been implemented.",
+        "Associations do not establish cause. Device accuracy is unverified."
+      ],
+      "algorithm_version": "7.0",
+      "rule_version": "7.0.1"
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Outdated analysis",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "consistent",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "comparison",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "analysis",
+        "value": "old",
+        "source": "synthetic",
+        "status": "OUTDATED"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "outlier",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      }
+    ],
+    "expected_rules": [
+      "I04",
+      "G01"
+    ],
+    "actual_rules": [
+      "I04",
+      "G01"
+    ],
+    "expected_conclusions": [
+      "stale",
+      "comparable"
+    ],
+    "actual_conclusions": [
+      "stale",
+      "comparable"
+    ],
+    "expected_action": "REVIEW_INFORMATION",
+    "selected_action": "REVIEW_INFORMATION",
+    "explanation_trace": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 101
+      },
+      "timestamp": "2025-04-07T12:00:00+00:00",
+      "initial": [
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "analysis",
+          "value": "old",
+          "source": "synthetic",
+          "status": "OUTDATED"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "comparison",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "consistent",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "outlier",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        }
+      ],
+      "trace": [
+        {
+          "rule": "I04",
+          "version": "7.0.1",
+          "priority": 965,
+          "premises": [
+            "analysis"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "stale",
+            "value": "yes",
+            "source": "I04",
+            "status": "AVAILABLE"
+          },
+          "explanation": "Earlier analysis cannot explain this reading. Review the record.",
+          "agenda": [
+            "I04",
+            "G01"
+          ]
+        },
+        {
+          "rule": "G01",
+          "version": "7.0.1",
+          "priority": 900,
+          "premises": [
+            "consistent",
+            "comparison"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "comparable",
+            "value": "yes",
+            "source": "G01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The saved comparison matches the recorded values and target snapshot.",
+          "agenda": [
+            "G01"
+          ]
+        }
+      ],
+      "decision": {
+        "primary": "REVIEW_INFORMATION",
+        "selected_rule": "I04",
+        "message": "Earlier analysis cannot explain this reading. Review the record.",
+        "secondary": []
+      },
+      "missing": [
+        "analysis: OUTDATED"
+      ],
+      "limitations": [
+        "Clinical safety assessment has not been implemented.",
+        "Associations do not establish cause. Device accuracy is unverified."
+      ],
+      "algorithm_version": "7.0",
+      "rule_version": "7.0.1"
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Wrong candidate ID",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "consistent",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "comparison",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "analysis",
+        "value": "invalid",
+        "source": "synthetic",
+        "status": "INVALID"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "outlier",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      }
+    ],
+    "expected_rules": [
+      "I03",
+      "G01"
+    ],
+    "actual_rules": [
+      "I03",
+      "G01"
+    ],
+    "expected_conclusions": [
+      "blocked",
+      "comparable"
+    ],
+    "actual_conclusions": [
+      "blocked",
+      "comparable"
+    ],
+    "expected_action": "REVIEW_INFORMATION",
+    "selected_action": "REVIEW_INFORMATION",
+    "explanation_trace": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 101
+      },
+      "timestamp": "2025-04-07T12:00:00+00:00",
+      "initial": [
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "analysis",
+          "value": "invalid",
+          "source": "synthetic",
+          "status": "INVALID"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "comparison",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "consistent",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "outlier",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        }
+      ],
+      "trace": [
+        {
+          "rule": "I03",
+          "version": "7.0.1",
+          "priority": 970,
+          "premises": [
+            "analysis"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "blocked",
+            "value": "yes",
+            "source": "I03",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The analysis does not match this reading. Review the record.",
+          "agenda": [
+            "I03",
+            "G01"
+          ]
+        },
+        {
+          "rule": "G01",
+          "version": "7.0.1",
+          "priority": 900,
+          "premises": [
+            "consistent",
+            "comparison"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "comparable",
+            "value": "yes",
+            "source": "G01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The saved comparison matches the recorded values and target snapshot.",
+          "agenda": [
+            "G01"
+          ]
+        }
+      ],
+      "decision": {
+        "primary": "REVIEW_INFORMATION",
+        "selected_rule": "I03",
+        "message": "The analysis does not match this reading. Review the record.",
+        "secondary": []
+      },
+      "missing": [
+        "analysis: INVALID"
+      ],
+      "limitations": [
+        "Clinical safety assessment has not been implemented.",
+        "Associations do not establish cause. Device accuracy is unverified."
+      ],
+      "algorithm_version": "7.0",
+      "rule_version": "7.0.1"
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Other patient",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 2,
+          "measurement_id": 101
+        },
+        "key": "recorded",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      }
+    ],
+    "expected_rules": [],
+    "actual_rules": [],
+    "expected_conclusions": [],
+    "actual_conclusions": [],
+    "expected_action": null,
+    "selected_action": null,
+    "explanation_trace": {
+      "rejection": "Evidence scope mismatch."
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Multi-step activation",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "consistent",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "comparison",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "analysis",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "outside",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "increasing",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "run",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      }
+    ],
+    "expected_rules": [
+      "G01",
+      "G02",
+      "T03",
+      "H01",
+      "C01",
+      "H02",
+      "C05"
+    ],
+    "actual_rules": [
+      "G01",
+      "G02",
+      "T03",
+      "H01",
+      "C01",
+      "H02",
+      "C05"
+    ],
+    "expected_conclusions": [
+      "comparable",
+      "usable",
+      "deviation",
+      "repeated",
+      "review_run",
+      "rise",
+      "combined_history"
+    ],
+    "actual_conclusions": [
+      "comparable",
+      "usable",
+      "deviation",
+      "repeated",
+      "review_run",
+      "rise",
+      "combined_history"
+    ],
+    "expected_action": "PRESENT_MULTIPLE",
+    "selected_action": "PRESENT_MULTIPLE",
+    "explanation_trace": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 101
+      },
+      "timestamp": "2025-04-07T12:00:00+00:00",
+      "initial": [
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "analysis",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "comparison",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "consistent",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "increasing",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "outside",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "run",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        }
+      ],
+      "trace": [
+        {
+          "rule": "G01",
+          "version": "7.0.1",
+          "priority": 900,
+          "premises": [
+            "consistent",
+            "comparison"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "comparable",
+            "value": "yes",
+            "source": "G01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The saved comparison matches the recorded values and target snapshot.",
+          "agenda": [
+            "G01"
+          ]
+        },
+        {
+          "rule": "G02",
+          "version": "7.0.1",
+          "priority": 890,
+          "premises": [
+            "comparable",
+            "analysis"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "usable",
+            "value": "yes",
+            "source": "G02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The analysis is bound to this reading and its eligible history.",
+          "agenda": [
+            "G02",
+            "T03"
+          ]
+        },
+        {
+          "rule": "T03",
+          "version": "7.0.1",
+          "priority": 650,
+          "premises": [
+            "comparable",
+            "outside"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "deviation",
+            "value": "yes",
+            "source": "T03",
+            "status": "AVAILABLE"
+          },
+          "explanation": "At least one reading is outside a configured target.",
+          "agenda": [
+            "T03",
+            "H01",
+            "H02"
+          ]
+        },
+        {
+          "rule": "H01",
+          "version": "7.0.1",
+          "priority": 610,
+          "premises": [
+            "usable",
+            "run"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "repeated",
+            "value": "yes",
+            "source": "H01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The history includes consecutive deviations against unchanged bounds.",
+          "agenda": [
+            "H01",
+            "H02"
+          ]
+        },
+        {
+          "rule": "C01",
+          "version": "7.0.1",
+          "priority": 730,
+          "premises": [
+            "deviation",
+            "repeated"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "review_run",
+            "value": "yes",
+            "source": "C01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "Review the current target difference alongside the recorded deviation history.",
+          "agenda": [
+            "C01",
+            "H02"
+          ]
+        },
+        {
+          "rule": "H02",
+          "version": "7.0.1",
+          "priority": 600,
+          "premises": [
+            "usable",
+            "increasing"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "rise",
+            "value": "yes",
+            "source": "H02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "At least one measured series has an increasing historical trend.",
+          "agenda": [
+            "H02"
+          ]
+        },
+        {
+          "rule": "C05",
+          "version": "7.0.1",
+          "priority": 780,
+          "premises": [
+            "review_run",
+            "rise"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "combined_history",
+            "value": "yes",
+            "source": "C05",
+            "status": "AVAILABLE"
+          },
+          "explanation": "Review the target differences and the increasing historical trend together.",
+          "agenda": [
+            "C05"
+          ]
+        }
+      ],
+      "decision": {
+        "primary": "PRESENT_MULTIPLE",
+        "selected_rule": "C05",
+        "message": "Review the target differences and the increasing historical trend together.",
+        "secondary": [
+          "At least one reading is outside a configured target.",
+          "The history includes consecutive deviations against unchanged bounds."
+        ]
+      },
+      "missing": [],
+      "limitations": [
+        "Clinical safety assessment has not been implemented.",
+        "Associations do not establish cause. Device accuracy is unverified."
+      ],
+      "algorithm_version": "7.0",
+      "rule_version": "7.0.1"
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Duplicate facts",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "consistent",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "comparison",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "analysis",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "all_within",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      },
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "all_within",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      }
+    ],
+    "expected_rules": [
+      "G01",
+      "G02",
+      "T02"
+    ],
+    "actual_rules": [
+      "G01",
+      "G02",
+      "T02"
+    ],
+    "expected_conclusions": [
+      "comparable",
+      "usable",
+      "within"
+    ],
+    "actual_conclusions": [
+      "comparable",
+      "usable",
+      "within"
+    ],
+    "expected_action": "EXPLAIN_TARGETS",
+    "selected_action": "EXPLAIN_TARGETS",
+    "explanation_trace": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 101
+      },
+      "timestamp": "2025-04-07T12:00:00+00:00",
+      "initial": [
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "all_within",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "analysis",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "comparison",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        },
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "consistent",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        }
+      ],
+      "trace": [
+        {
+          "rule": "G01",
+          "version": "7.0.1",
+          "priority": 900,
+          "premises": [
+            "consistent",
+            "comparison"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "comparable",
+            "value": "yes",
+            "source": "G01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The saved comparison matches the recorded values and target snapshot.",
+          "agenda": [
+            "G01"
+          ]
+        },
+        {
+          "rule": "G02",
+          "version": "7.0.1",
+          "priority": 890,
+          "premises": [
+            "comparable",
+            "analysis"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "usable",
+            "value": "yes",
+            "source": "G02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The analysis is bound to this reading and its eligible history.",
+          "agenda": [
+            "G02",
+            "T02"
+          ]
+        },
+        {
+          "rule": "T02",
+          "version": "7.0.1",
+          "priority": 500,
+          "premises": [
+            "comparable",
+            "all_within"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "within",
+            "value": "yes",
+            "source": "T02",
+            "status": "AVAILABLE"
+          },
+          "explanation": "All three readings fall within their configured targets.",
+          "agenda": [
+            "T02"
+          ]
+        }
+      ],
+      "decision": {
+        "primary": "EXPLAIN_TARGETS",
+        "selected_rule": "T02",
+        "message": "All three readings fall within their configured targets.",
+        "secondary": []
+      },
+      "missing": [],
+      "limitations": [
+        "Clinical safety assessment has not been implemented.",
+        "Associations do not establish cause. Device accuracy is unverified."
+      ],
+      "algorithm_version": "7.0",
+      "rule_version": "7.0.1"
+    },
+    "passed": true
+  },
+  {
+    "scenario": "Termination",
+    "initial_facts": [
+      {
+        "scope": {
+          "patient_id": 1,
+          "measurement_id": 101
+        },
+        "key": "recorded",
+        "value": "yes",
+        "source": "synthetic",
+        "status": "AVAILABLE"
+      }
+    ],
+    "expected_rules": [
+      "S01"
+    ],
+    "actual_rules": [
+      "S01"
+    ],
+    "expected_conclusions": [
+      "acknowledged"
+    ],
+    "actual_conclusions": [
+      "acknowledged"
+    ],
+    "expected_action": "ACKNOWLEDGE_RECORDING",
+    "selected_action": "ACKNOWLEDGE_RECORDING",
+    "explanation_trace": {
+      "scope": {
+        "patient_id": 1,
+        "measurement_id": 101
+      },
+      "timestamp": "2025-04-07T12:00:00+00:00",
+      "initial": [
+        {
+          "scope": {
+            "patient_id": 1,
+            "measurement_id": 101
+          },
+          "key": "recorded",
+          "value": "yes",
+          "source": "synthetic",
+          "status": "AVAILABLE"
+        }
+      ],
+      "trace": [
+        {
+          "rule": "S01",
+          "version": "7.0.1",
+          "priority": 100,
+          "premises": [
+            "recorded"
+          ],
+          "conclusion": {
+            "scope": {
+              "patient_id": 1,
+              "measurement_id": 101
+            },
+            "key": "acknowledged",
+            "value": "yes",
+            "source": "S01",
+            "status": "AVAILABLE"
+          },
+          "explanation": "The measurement was recorded.",
+          "agenda": [
+            "S01"
+          ]
+        }
+      ],
+      "decision": {
+        "primary": "ACKNOWLEDGE_RECORDING",
+        "selected_rule": "S01",
+        "message": "The measurement was recorded.",
+        "secondary": []
+      },
+      "missing": [],
+      "limitations": [
+        "Clinical safety assessment has not been implemented.",
+        "Associations do not establish cause. Device accuracy is unverified."
+      ],
+      "algorithm_version": "7.0",
+      "rule_version": "7.0.1"
+    },
+    "passed": true
+  }
+]

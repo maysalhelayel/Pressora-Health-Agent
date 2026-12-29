@@ -1,0 +1,1256 @@
+[
+  {
+    "scenario": "Empty",
+    "expected": 0,
+    "actual": 0,
+    "passed": true,
+    "eligible": 0,
+    "recorded": 0,
+    "statistics": [
+      {},
+      {},
+      {}
+    ],
+    "findings": [
+      "limited"
+    ],
+    "milliseconds": 33.86
+  },
+  {
+    "scenario": "Single",
+    "expected": 107,
+    "actual": 107,
+    "passed": true,
+    "eligible": 1,
+    "recorded": 1,
+    "statistics": [
+      {
+        "maximum": 107,
+        "mean": 107,
+        "median": 107,
+        "minimum": 107
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75
+      }
+    ],
+    "findings": [
+      "limited"
+    ],
+    "milliseconds": 36.91
+  },
+  {
+    "scenario": "Multiple",
+    "expected": 106,
+    "actual": 106,
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 112,
+        "mean": 106,
+        "median": 106,
+        "minimum": 100,
+        "range": 12,
+        "standard_deviation": 4.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 9358.58
+  },
+  {
+    "scenario": "Increasing",
+    "expected": "INCREASING",
+    "actual": "INCREASING",
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 112,
+        "mean": 106,
+        "median": 106,
+        "minimum": 100,
+        "range": 12,
+        "standard_deviation": 4.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 69.29
+  },
+  {
+    "scenario": "Decreasing",
+    "expected": "DECREASING",
+    "actual": "DECREASING",
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 112,
+        "mean": 106,
+        "median": 106,
+        "minimum": 100,
+        "range": 12,
+        "standard_deviation": 4.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 39.22
+  },
+  {
+    "scenario": "Stable",
+    "expected": "APPROXIMATELY_STABLE",
+    "actual": "APPROXIMATELY_STABLE",
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 110,
+        "mean": 110,
+        "median": 110,
+        "minimum": 110,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 31.88
+  },
+  {
+    "scenario": "Weak",
+    "expected": "WEAK_LINEAR_FIT",
+    "actual": "WEAK_LINEAR_FIT",
+    "passed": true,
+    "eligible": 8,
+    "recorded": 8,
+    "statistics": [
+      {
+        "maximum": 140,
+        "mean": 110,
+        "median": 110.0,
+        "minimum": 80,
+        "range": 60,
+        "standard_deviation": 30.0
+      },
+      {
+        "maximum": 70,
+        "mean": 70,
+        "median": 70.0,
+        "minimum": 70,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75.0,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 33.99
+  },
+  {
+    "scenario": "Variability",
+    "expected": 30,
+    "actual": 30.0,
+    "passed": true,
+    "eligible": 8,
+    "recorded": 8,
+    "statistics": [
+      {
+        "maximum": 140,
+        "mean": 110,
+        "median": 110.0,
+        "minimum": 80,
+        "range": 60,
+        "standard_deviation": 30.0
+      },
+      {
+        "maximum": 70,
+        "mean": 70,
+        "median": 70.0,
+        "minimum": 70,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75.0,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 32.57
+  },
+  {
+    "scenario": "Morning and evening",
+    "expected": 10,
+    "actual": 10,
+    "passed": true,
+    "eligible": 8,
+    "recorded": 8,
+    "statistics": [
+      {
+        "maximum": 115,
+        "mean": 110,
+        "median": 110.0,
+        "minimum": 105,
+        "range": 10,
+        "standard_deviation": 5.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80.0,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75.0,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "time.diastolic.morning.night",
+      "time.heart_rate.morning.night",
+      "time.systolic.morning.night",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 30.42
+  },
+  {
+    "scenario": "Repeated deviations",
+    "expected": 3,
+    "actual": 3,
+    "passed": true,
+    "eligible": 6,
+    "recorded": 6,
+    "statistics": [
+      {
+        "maximum": 127,
+        "mean": 114.83333333333333,
+        "median": 122.5,
+        "minimum": 95,
+        "range": 32,
+        "standard_deviation": 13.849388273694819
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80.0,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75.0,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "repeat.systolic",
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 74.11
+  },
+  {
+    "scenario": "Missing targets",
+    "expected": 7,
+    "actual": 7,
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 112,
+        "mean": 106,
+        "median": 106,
+        "minimum": 100,
+        "range": 12,
+        "standard_deviation": 4.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 59.64
+  },
+  {
+    "scenario": "Partial targets",
+    "expected": 7,
+    "actual": 7,
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 112,
+        "mean": 106,
+        "median": 106,
+        "minimum": 100,
+        "range": 12,
+        "standard_deviation": 4.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 38.91
+  },
+  {
+    "scenario": "Changed targets",
+    "expected": 3,
+    "actual": 3,
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 112,
+        "mean": 106,
+        "median": 106,
+        "minimum": 100,
+        "range": 12,
+        "standard_deviation": 4.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "repeat.systolic",
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 34.93
+  },
+  {
+    "scenario": "Inconsistent excluded",
+    "expected": [
+      2,
+      4
+    ],
+    "actual": [
+      2,
+      4
+    ],
+    "passed": true,
+    "eligible": 4,
+    "recorded": 6,
+    "statistics": [
+      {
+        "maximum": 119,
+        "mean": 117,
+        "median": 117.5,
+        "minimum": 114,
+        "range": 5,
+        "standard_deviation": 1.8708286933869707
+      },
+      {
+        "maximum": 78,
+        "mean": 75.5,
+        "median": 75.5,
+        "minimum": 73,
+        "range": 5,
+        "standard_deviation": 1.8027756377319946
+      },
+      {
+        "maximum": 75,
+        "mean": 72,
+        "median": 73.0,
+        "minimum": 67,
+        "range": 8,
+        "standard_deviation": 3.082207001484488
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 19.21
+  },
+  {
+    "scenario": "Insufficient baseline",
+    "expected": null,
+    "actual": null,
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 112,
+        "mean": 106,
+        "median": 106,
+        "minimum": 100,
+        "range": 12,
+        "standard_deviation": 4.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 39.97
+  },
+  {
+    "scenario": "Personal statistical flag",
+    "expected": -1,
+    "actual": -1,
+    "passed": true,
+    "eligible": 65,
+    "recorded": 65,
+    "statistics": [
+      {
+        "maximum": 175,
+        "mean": 119.04615384615384,
+        "median": 118,
+        "minimum": 112,
+        "range": 63,
+        "standard_deviation": 7.9293627044932355
+      },
+      {
+        "maximum": 103,
+        "mean": 76.04615384615384,
+        "median": 76,
+        "minimum": 72,
+        "range": 31,
+        "standard_deviation": 4.089125425511197
+      },
+      {
+        "maximum": 125,
+        "mean": 73.13846153846154,
+        "median": 73,
+        "minimum": 67,
+        "range": 58,
+        "standard_deviation": 7.185191872770045
+      }
+    ],
+    "findings": [
+      "different",
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic"
+    ],
+    "milliseconds": 834.86
+  },
+  {
+    "scenario": "Compatible findings",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 112,
+        "mean": 106,
+        "median": 106,
+        "minimum": 100,
+        "range": 12,
+        "standard_deviation": 4.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 38.44
+  },
+  {
+    "scenario": "No opportunities",
+    "expected": null,
+    "actual": null,
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 112,
+        "mean": 106,
+        "median": 106,
+        "minimum": 100,
+        "range": 12,
+        "standard_deviation": 4.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 33.68
+  },
+  {
+    "scenario": "Completed opportunities",
+    "expected": 7,
+    "actual": 7,
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 112,
+        "mean": 106,
+        "median": 106,
+        "minimum": 100,
+        "range": 12,
+        "standard_deviation": 4.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "routine",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 37.58
+  },
+  {
+    "scenario": "Dismissal is separate",
+    "expected": [
+      1,
+      0
+    ],
+    "actual": [
+      1,
+      0
+    ],
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 112,
+        "mean": 106,
+        "median": 106,
+        "minimum": 100,
+        "range": 12,
+        "standard_deviation": 4.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "routine",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 44.55
+  },
+  {
+    "scenario": "Date range",
+    "expected": 3,
+    "actual": 3,
+    "passed": true,
+    "eligible": 3,
+    "recorded": 3,
+    "statistics": [
+      {
+        "maximum": 104,
+        "mean": 102,
+        "median": 102,
+        "minimum": 100,
+        "range": 4,
+        "standard_deviation": 1.632993161855452
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 29.29
+  },
+  {
+    "scenario": "Future excluded",
+    "expected": 1,
+    "actual": 1,
+    "passed": true,
+    "eligible": 1,
+    "recorded": 1,
+    "statistics": [
+      {
+        "maximum": 100,
+        "mean": 100,
+        "median": 100,
+        "minimum": 100
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75
+      }
+    ],
+    "findings": [
+      "limited"
+    ],
+    "milliseconds": 14.4
+  },
+  {
+    "scenario": "Cross-patient isolation",
+    "expected": "rejected",
+    "actual": "rejected",
+    "passed": true,
+    "eligible": null,
+    "recorded": null,
+    "statistics": [],
+    "findings": [],
+    "milliseconds": 0.13
+  },
+  {
+    "scenario": "Identity consent",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 112,
+        "mean": 106,
+        "median": 106,
+        "minimum": 100,
+        "range": 12,
+        "standard_deviation": 4.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 37.75
+  },
+  {
+    "scenario": "Identity excluded",
+    "expected": [],
+    "actual": [],
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 112,
+        "mean": 106,
+        "median": 106,
+        "minimum": 100,
+        "range": 12,
+        "standard_deviation": 4.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 41.39
+  },
+  {
+    "scenario": "Shared metrics",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 112,
+        "mean": 106,
+        "median": 106,
+        "minimum": 100,
+        "range": 12,
+        "standard_deviation": 4.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 97.55
+  },
+  {
+    "scenario": "Medical rules disabled",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 112,
+        "mean": 106,
+        "median": 106,
+        "minimum": 100,
+        "range": 12,
+        "standard_deviation": 4.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 34.79
+  },
+  {
+    "scenario": "PDF generation",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 112,
+        "mean": 106,
+        "median": 106,
+        "minimum": 100,
+        "range": 12,
+        "standard_deviation": 4.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 101.49
+  },
+  {
+    "scenario": "Large history",
+    "expected": 1001,
+    "actual": 1001,
+    "passed": true,
+    "eligible": 1001,
+    "recorded": 1001,
+    "statistics": [
+      {
+        "maximum": 124,
+        "mean": 117.90309690309691,
+        "median": 118,
+        "minimum": 112,
+        "range": 12,
+        "standard_deviation": 3.7051143743578723
+      },
+      {
+        "maximum": 80,
+        "mean": 75.96403596403596,
+        "median": 76,
+        "minimum": 72,
+        "range": 8,
+        "standard_deviation": 2.5377677257140023
+      },
+      {
+        "maximum": 77,
+        "mean": 72.2057942057942,
+        "median": 72,
+        "minimum": 67,
+        "range": 10,
+        "standard_deviation": 3.0679299534713933
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic"
+    ],
+    "milliseconds": 607.76
+  },
+  {
+    "scenario": "Reproducible snapshot",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "eligible": 7,
+    "recorded": 7,
+    "statistics": [
+      {
+        "maximum": 112,
+        "mean": 106,
+        "median": 106,
+        "minimum": 100,
+        "range": 12,
+        "standard_deviation": 4.0
+      },
+      {
+        "maximum": 80,
+        "mean": 80,
+        "median": 80,
+        "minimum": 80,
+        "range": 0,
+        "standard_deviation": 0.0
+      },
+      {
+        "maximum": 75,
+        "mean": 75,
+        "median": 75,
+        "minimum": 75,
+        "range": 0,
+        "standard_deviation": 0.0
+      }
+    ],
+    "findings": [
+      "trend.diastolic",
+      "trend.heart_rate",
+      "trend.systolic",
+      "spread.diastolic",
+      "spread.heart_rate",
+      "spread.systolic",
+      "limited"
+    ],
+    "milliseconds": 69.41
+  }
+]

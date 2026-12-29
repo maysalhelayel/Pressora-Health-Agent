@@ -1,0 +1,81 @@
+﻿Name                                           Stmts   Miss  Cover   Missing
+----------------------------------------------------------------------------
+pressora\__init__.py                               0      0   100%
+pressora\agent\__init__.py                         0      0   100%
+pressora\agent\action.py                           0      0   100%
+pressora\agent\adaptive_interaction.py           199      7    96%   90, 96, 189, 199, 201, 209, 248
+pressora\agent\anomaly_detection.py               61      0   100%
+pressora\agent\controller.py                       0      0   100%
+pressora\agent\data_models.py                    140      3    98%   195, 216, 218
+pressora\agent\health_knowledge_base.py          112      1    99%   129
+pressora\agent\health_reports.py                 185      4    98%   67, 87, 220, 223
+pressora\agent\measurement_evaluation.py          81      7    91%   134, 153, 172, 283, 289, 299, 305
+pressora\agent\measurement_scheduler.py          248      6    98%   172, 178, 182, 200, 277, 310
+pressora\agent\patient_memory.py                 288     19    93%   329, 331, 402-403, 409, 441, 444, 449, 452, 454-455, 462, 467, 479, 494, 545, 547-549
+pressora\agent\pattern_models.py                 154      4    97%   55, 80, 82, 179
+pressora\agent\pattern_recognition.py            180      3    98%   142, 201, 255
+pressora\agent\perception.py                      80      3    96%   53, 81, 168
+pressora\agent\production_rules.py                 6      0   100%
+pressora\agent\question_bank.py                   30      0   100%
+pressora\agent\reasoning.py                      178      4    98%   161, 168, 180, 209
+pressora\agent\reasoning_evidence.py             175     10    94%   25, 71, 92, 95, 105, 107, 109, 140-142
+pressora\agent\report_text.py                     56      2    96%   57, 70
+pressora\agent\revisions.py                       31      1    97%   39
+pressora\agent\safety.py                         126      3    98%   112, 114, 131
+pressora\app.py                                   22     11    50%   17-20, 31-37, 41
+pressora\database\__init__.py                      2      0   100%
+pressora\database\__main__.py                      7      7     0%   3-13
+pressora\database\base.py                         26      2    92%   23, 25
+pressora\database\connection.py                   57     11    81%   29-38, 44-45
+pressora\database\migrations.py                   47      0   100%
+pressora\database\models.py                      165      0   100%
+pressora\database\repositories.py                430     52    88%   49, 51, 76, 105, 109, 120, 164, 191, 193, 225, 229, 246, 248, 255, 267, 283, 307, 311, 315, 331, 334, 358, 362, 365-367, 390, 410, 442, 481, 483, 499, 518, 521, 541, 552, 577, 607, 613, 635, 673, 676, 692-694, 732, 737, 741, 767, 770, 787, 791
+pressora\security\__init__.py                      0      0   100%
+pressora\security\passwords.py                    12      1    92%   13
+pressora\services\__init__.py                      0      0   100%
+pressora\services\authentication.py               69      3    96%   83, 87, 89
+pressora\services\dialogue.py                    154     13    92%   46, 60, 68, 73, 76, 87, 90, 140, 148-149, 158, 170, 180
+pressora\services\history.py                     135      8    94%   26, 41, 43, 76, 121-122, 151, 153
+pressora\services\management.py                   98      7    93%   32, 49, 58, 64, 101, 110, 115
+pressora\services\measurements.py                 72      5    93%   58, 80, 84, 99, 101
+pressora\services\onboarding.py                  101      5    95%   63, 103, 218, 222, 236
+pressora\services\patterns.py                     43      2    95%   27, 37
+pressora\services\proactive.py                    57      7    88%   32, 37, 51-54, 66, 73
+pressora\services\reasoning.py                    34      5    85%   33, 38, 43, 46-47
+pressora\services\report_pdf.py                  114      4    96%   140-143
+pressora\services\reports.py                      32      1    97%   21
+pressora\services\safety.py                       37      6    84%   12, 14, 16, 18, 21, 25
+pressora\synthetic_anomalies.py                   26      3    88%   38-47
+pressora\synthetic_anomaly_charts.py              71     71     0%   2-101
+pressora\synthetic_anomaly_optimization.py       298    154    48%   56, 79, 174-179, 187, 193-228, 239-240, 244-300, 304-329, 333-354, 360-381, 385
+pressora\synthetic_dialogue.py                    99      5    95%   93, 130, 155-157
+pressora\synthetic_integration.py                225     11    95%   97-101, 288-289, 296, 306-308
+pressora\synthetic_management.py                 170      4    98%   43, 85-86, 189
+pressora\synthetic_management_performance.py      52     52     0%   2-63
+pressora\synthetic_patterns.py                    32      3    91%   57-59
+pressora\synthetic_performance.py                117     73    38%   52-62, 66-128, 132-143
+pressora\synthetic_proactive.py                  139      5    96%   102, 125, 203-205
+pressora\synthetic_reasoning.py                   33      3    91%   78-80
+pressora\synthetic_reports.py                     79      4    95%   63, 116-118
+pressora\synthetic_safety.py                      93      6    94%   57-59, 65, 122-124
+pressora\synthetic_verification.py                61      3    95%   71-73
+pressora\ui\__init__.py                            0      0   100%
+pressora\ui\application.py                       336    108    68%   88-89, 94-95, 115, 125, 148, 150-151, 164-168, 189-190, 201-202, 205-209, 211-212, 220-223, 237-238, 242-246, 248-249, 256-257, 261-265, 267-268, 320-327, 339-340, 343-350, 357-358, 361-365, 376-378, 381-388, 402-409, 420-427, 441-448, 460-472, 477-487, 492-496
+pressora\ui\auth_screens.py                       20      0   100%
+pressora\ui\check_in.py                          138     34    75%   28, 36-37, 41, 48, 51, 54-57, 59, 61-64, 67, 69-70, 101, 106-110, 122, 136-140, 144, 154, 156-157
+pressora\ui\companion.py                         213     33    85%   225-230, 244-247, 251-273
+pressora\ui\expressions.py                       120      7    94%   114, 141, 172-176
+pressora\ui\history.py                           162     72    56%   26-34, 55, 62, 65, 69, 73-74, 86, 96, 120-124, 127-151, 154-157, 162-194, 201, 208-213, 218, 220
+pressora\ui\home_screens.py                      231     17    93%   59, 97-100, 108-109, 156, 169, 180, 200, 215, 223, 238, 287, 302, 346
+pressora\ui\measurement_controls.py               41      9    78%   28-30, 87-89, 96-98
+pressora\ui\measurement_screens.py               111      4    96%   64, 105, 108-109
+pressora\ui\onboarding_screens.py                205     67    67%   117-147, 156-158, 162, 170, 181-191, 194-203, 206-207, 210-211, 275-277, 291-292, 296, 302-309, 380, 446-449, 463-465, 470-471, 494-500, 503-504, 585
+pressora\ui\pattern_screen.py                    160     25    84%   115, 117, 122, 134, 155-178, 187, 195, 213
+pressora\ui\proactive.py                         126      7    94%   64-65, 98, 103, 109-111
+pressora\ui\reading.py                            86      6    93%   46-48, 84, 105, 125
+pressora\ui\reports.py                           174     28    84%   48, 57, 60-62, 73-74, 79, 91, 107-108, 118, 135, 174-188, 220
+pressora\ui\settings.py                          134     80    40%   19, 25, 30-31, 33-35, 42-43, 59, 65, 68-85, 88, 91-120, 124-160, 192-194
+pressora\ui\theme.py                              32      0   100%
+pressora\ui\visual.py                            126      3    98%   112-114
+----------------------------------------------------------------------------
+TOTAL                                           7954   1124    86%

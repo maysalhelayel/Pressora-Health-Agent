@@ -1,0 +1,53 @@
+# Python environments and packaging
+.venv/
+.venv-ecg/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# Local databases and patient data
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+data/
+datasets/
+local_data/
+patient_data/
+patient_data_*/
+patient_records/
+patient_records_*/
+patient_data*.csv
+patient_data*.json
+patient_records*.csv
+patient_records*.json
+
+# Local editor preferences and database sidecars
+.vscode/
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
